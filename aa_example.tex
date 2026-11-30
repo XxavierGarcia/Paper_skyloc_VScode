@@ -842,10 +842,28 @@ bands of equal area, the 90\,\% regions contain the true position for
 those with $19.5^\circ < |\delta| < 41.8^\circ$, but only for 65--74\,\%
 of those with $|\delta| > 41.8^\circ$. Seven of the nine pairs for which
 the true position lies outside all three maps have $|\delta| > 60^\circ$.
-For one of them ($\delta = +76^\circ$), repeating the single-image
+
+For one of these pairs ($\delta = +76^\circ$), repeating the single-image
 analysis on the same data with 3000 instead of 1000 live points and longer
 random walks still leaves the true position outside the 90\,\% credible
-region.
+region. We then repeated this analysis, together with five other
+single-image analyses of sources near the poles whose maps miss the true
+position (five first images and one second image in total, with
+$65^\circ \le |\delta| \le 81^\circ$), on the same data, changing only the
+coordinates in which the sampler explores the sky: the zenith and azimuth
+angles relative to the axis joining H1 and L1, and the arrival time at H1
+\citep{bilby_pipe_paper}. The likelihood is the same and the prior on the
+sky is still isotropic. In all six cases these runs place samples on the
+part of the ring (Sect.~\ref{sec:antenna_pattern}) that passes close to
+the pole, with likelihoods close to the highest found anywhere on the sky
+and higher than that of any sample the runs in right ascension and
+declination placed there. The true position then lies inside the
+90\,\% credible region in five of the six cases and at the 92\,\% level in
+the sixth, and the 90\,\% areas grow by factors between $1.2$ and $2.2$.
+For these sources, the deficit therefore comes from how the sampler
+explores the sky in right ascension and declination, and their maps are
+too small.
+
 Because the deficit is similar for the single-image and joint
 maps, it affects the improvement factors reported below, which are ratios
 of areas, much less than the absolute areas. When each map is evaluated
@@ -884,26 +902,30 @@ $10\,\mathrm{deg}^2$, the benchmark commonly adopted for host-galaxy
 identification and multimessenger follow-up with wide-field survey
 telescopes \citep{Abbott2020Prospects}.
 
-Figure~\ref{fig:skymap_example} shows a typical example, the pair inj002,
-whose images arrive $5.6$ hours apart. Image~1 alone is localized to a long
-arc of $978\,\mathrm{deg}^2$, the characteristic shape for a two-detector
-network, and image~2 to $430\,\mathrm{deg}^2$. The joint analysis reduces
-the area to $27\,\mathrm{deg}^2$, $16$ times smaller than that of the best
-single image.
+Figure~\ref{fig:skymap_example} shows an example, the pair inj007, whose
+images arrive $2.5$ days apart. This delay is $11.9$ sidereal hours away from
+the nearest whole number of sidereal days, so between the two images the
+network has turned by almost the largest possible angle
+(Sect.~\ref{sec:results_timedelay}). With H1+L1, image~1 alone is localized
+to a long arc of $2031.5\,\mathrm{deg}^2$, the characteristic shape for a
+two-detector network, and image~2 to $976.8\,\mathrm{deg}^2$. The joint
+analysis reduces the area to $96.6\,\mathrm{deg}^2$, $10.1$ times smaller
+than that of the best single image.
 
 \begin{figure*}[htbp]
     \centering
-    % 100 dpi PNGs: 1 px = 0.72 bp; trim = {left bottom right top}
-    \includegraphics[width=0.32\hsize,trim={50.4bp 98.6bp 38.9bp 83.5bp},clip]{Figures/inj002_skyloc_img1.png}
-    \hfill
-    \includegraphics[width=0.32\hsize,trim={50.4bp 98.6bp 38.9bp 83.5bp},clip]{Figures/inj002_skyloc_img2.png}
-    \hfill
-    \includegraphics[width=0.32\hsize,trim={50.4bp 98.6bp 38.9bp 83.5bp},clip]{Figures/inj002_skyloc_joint.png}
-    \caption{Sky maps of the pair inj002, whose images are separated by
-    $5.6$ hours: image~1 (left, $A_{90} = 978\,\mathrm{deg}^2$), image~2
-    (center, $430\,\mathrm{deg}^2$), and the joint analysis (right,
-    $27\,\mathrm{deg}^2$). Contours enclose the 50\% and 90\% credible
-    regions.}
+    \includegraphics[width=\hsize]{Figures/inj007_globe_hl_hlv.png}
+    \caption{Sky maps of the pair inj007, whose images are separated by
+    $2.5$ days ($11.9$ sidereal hours of Earth rotation). Left: H1+L1, on a
+    globe centered on the true position (white star), with the 90\%
+    credible regions of image~1 (blue, $A_{90} = 2031.5\,\mathrm{deg}^2$)
+    and image~2 (orange, $976.8\,\mathrm{deg}^2$), and the 50\% and 90\%
+    credible regions of the joint analysis (dark and light green,
+    $A_{90} = 96.6\,\mathrm{deg}^2$). Grid lines every $30^\circ$ in
+    declination and 4 hours in right ascension. Right: zoom on the same
+    position with H1+L1+V1 (image~1 $13.8\,\mathrm{deg}^2$, image~2
+    $58.5\,\mathrm{deg}^2$, joint $9.4\,\mathrm{deg}^2$), with the H1+L1
+    joint 90\% region dashed for comparison.}
     \label{fig:skymap_example}
 \end{figure*}
 
@@ -1084,10 +1106,8 @@ below that of the \texttt{core} events with similar HL areas.
 
 \begin{figure*}[htbp]
     \centering
-    % The PNG holds both panels; each is cut out separately (250 dpi: 1 px = 0.288 bp)
-    \includegraphics[width=0.45\hsize,trim={0 0 426.82bp 0},clip]{Figures/hl_vs_hlv_snr.png}
-    \hspace{0.06\hsize}
-    \includegraphics[width=0.4393\hsize,trim={437.18bp 0 0 0},clip]{Figures/hl_vs_hlv_snr.png}
+    % Drawn at its printed size (page width), so it is not scaled
+    \includegraphics[width=\hsize]{Figures/hl_vs_hlv_snr.png}
     \caption{Network SNR with H1+L1+V1 ($\rho_{\rm HLV}$) versus H1+L1
     ($\rho_{\rm HL}$) for the 157 events. Grey points are events not
     selected for the Virgo analysis; colored points are the 40 events of
@@ -1099,7 +1119,7 @@ below that of the \texttt{core} events with similar HL areas.
 
 Because this selection deliberately overrepresents events favorable to
 Virgo, the median statistics reported below describe this stratified
-subsample and \emph{must not} be compared directly to the population-level
+subsample and must not be compared directly to the population-level
 medians of Sect.~\ref{sec:results_hl}. Instead, every comparison in this
 section is made event by event: the same 40 events are re-analyzed with the
 H1+L1+V1 (HLV) network, using the Virgo O5 low-sensitivity design curve
@@ -1123,7 +1143,7 @@ Appendix~\ref{app:virgo_table}.
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.85\hsize]{Figures/hl_vs_hlv_area90_slopechart.png}
+    \includegraphics[width=\hsize]{Figures/hl_vs_hlv_area90_slopechart.png}
     \caption{Joint 90\% credible area for each of the 40 events, with H1+L1
     (open markers) and H1+L1+V1 (filled markers), grouped by selection
     category. The dotted line marks $10\,\mathrm{deg}^2$.}
@@ -1150,7 +1170,9 @@ has a median of $11.5$ across the subsample (range $2.4$-$93.8$), and the
 median joint area drops from $109.0\,\mathrm{deg}^2$ (HL) to
 $10.0\,\mathrm{deg}^2$ (HLV). Twenty of the 40 events ($50\,\%$) fall below
 the $10\,\mathrm{deg}^2$ benchmark with Virgo, compared to a single event
-with H1+L1 alone. The median dominant-constellation fraction rises
+with H1+L1 alone. The pair inj007 of Fig.~\ref{fig:skymap_example} shows
+this gain on the sky: with Virgo its joint area drops from $96.6$ to
+$9.4\,\mathrm{deg}^2$ (right panel). The median dominant-constellation fraction rises
 correspondingly, from $65.6\,\%$ (HL) to $99.3\,\%$ (HLV), and the number
 of events with more than $90\,\%$ of the probability in a single
 constellation grows from 13 to 24. The constellation fraction is a coarse
