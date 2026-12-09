@@ -26,7 +26,7 @@
    \title{Astronomy \& Astrophysics \LaTeX\ template}
 
 
-   \author{Xavier Garcia Sàbat\inst{1}\corrauth{xavier.garcia@uib.cat}
+   \author{Xavier Garcia Sàbat\inst{1}\corrauth{xavier.garcia@uib.cat}, Ángel Garrón\inst{1},
         \and David Keitel\inst{1}
         }
 
@@ -55,14 +55,14 @@
    hypothesis. For a stratified subsample of 40 pairs, we repeat the
    analysis with Virgo.}
   % results
-   {With the two LIGO detectors, the joint analysis reduces the 90\%
+   {With the two LIGO detectors, the joint analysis reduces the 90\,\%
    credible sky area of every pair, and the median area from
    $563\,\mathrm{deg}^2$ for the best single image to $91\,\mathrm{deg}^2$,
    a median improvement by a factor of $5.2$. The gain is set by the
    rotation of the Earth between the two arrivals rather than by the time
    delay itself: pairs for which the orientation of the network differs by
    more than $15^\circ$ between the two images improve by a median factor
-   of $8.3$, against $2.1$ for the rest. Six pairs ($3.8\%$) reach areas
+   of $8.3$, against $2.1$ for the rest. Six pairs ($3.8\,\%$) reach areas
    below $10\,\mathrm{deg}^2$. In the Virgo subsample, adding Virgo reduces
    the joint areas by a median factor of $11.5$ and brings half of the
    pairs below $10\,\mathrm{deg}^2$, while the gain from the second image
@@ -75,9 +75,7 @@
    detectors the second image still helps, but less, because Virgo and the
    second image largely provide the same geometric information.}
 
-   \keywords{gravitational waves -- strong gravitational lensing -- parameter estimation -- sky localization --
-binary black holes -- LIGO
-               }
+   \keywords{gravitational waves -- gravitational lensing: strong -- methods: data analysis -- methods: statistical -- stars: black holes}
 
    \maketitle
 
@@ -159,7 +157,8 @@ simulated population, the parameter estimation, and the sky maps.
 Section~\ref{sec:results_hl} presents the results for the H1+L1 network,
 and Sect.~\ref{sec:virgo} those obtained when Virgo is added. We summarize
 our conclusions in Sect.~\ref{sec:conclusions}.
-Appendix~\ref{app:calibration} checks the calibration of the sky maps.
+Appendix~\ref{app:calibration} checks the calibration of the sky maps, and
+Appendix~\ref{app:virgo_table} gives the per-event results of the Virgo subsample.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{Methods}
@@ -217,7 +216,7 @@ and analyzed on its own with \textsc{Bilby}
 and recovery both use the \texttt{IMRPhenomXPNR} waveform model
 \citep{IMRPhenomXPNR}. We sample with \textsc{Dynesty} \citep{MCMC_vs_NS},
 using 1000 live points and combining three independent runs per image. The
-analysis band is $20$-$896\,\mathrm{Hz}$. The prior is isotropic in sky
+analysis band is $20$--$896\,\mathrm{Hz}$. The prior is isotropic in sky
 position and uniform in luminosity distance between $50$ and
 $20\,000\,\mathrm{Mpc}$, and the chirp mass prior spans $\pm 30\,\%$ around
 the injected value.
@@ -275,12 +274,12 @@ with \texttt{ligo-skymap-constellations}.
 \section{Sky localization with the H1+L1 network}
 \label{sec:results_hl}
 
-We now assess the improvement in sky localization achieved by the coherent joint analysis of strongly lensed image pairs, relative to the analysis of each image in isolation, for the two-detector H1+L1 (HL) network under projected O5a sensitivity \citep{O5PSD}, across the full sample of 157 analyzed events.
+We now assess the improvement in sky localization achieved by the joint analysis of strongly lensed image pairs, relative to the analysis of each image in isolation, for the two-detector H1+L1 (HL) network under projected O5a sensitivity \citep{O5PSD}, across the full sample of 157 analyzed events.
 
-\subsection{90\% credible sky area}
+\subsection{\texorpdfstring{90\,\%}{90\%} credible sky area}
 \label{sec:results_area90}
 
-For each of the 157 events, we compute the 90\% credible sky area $A_{90}$
+For each of the 157 events, we compute the 90\,\% credible sky area $A_{90}$
 (Eq.~\eqref{eq:A90}) from the single-image posteriors of image~1 and
 image~2, and from the joint posterior. We define the best single-image area
 as $A_{90}^{\rm best} \equiv \min(A_{90}^{(1)}, A_{90}^{(2)})$, and the
@@ -293,7 +292,7 @@ per-event improvement factor from combining the two images as
 Figure~\ref{fig:cdf_pdf_area90} shows the cumulative and probability density
 distributions of $A_{90}$ for the best single-image and joint analyses. The
 joint distribution is shifted to smaller areas across the entire sample: the
-median 90\% credible area drops from $562.5\,\mathrm{deg}^2$ (best single image) to $90.7\,\mathrm{deg}^2$ (joint), a median improvement factor of
+median 90\,\% credible area drops from $562.5\,\mathrm{deg}^2$ (best single image) to $90.7\,\mathrm{deg}^2$ (joint), a median improvement factor of
 $\mathrm{IF}_{\rm joint} = 5.19$. The joint analysis reduces the sky area of every one of the 157 events, with $\mathrm{IF}_{\rm joint}$
 between $1.11$ and $27.90$. The improvement is therefore general, and does
 not come from just a few events with a favorable sky position. Six events ($3.8\,\%$) reach a joint area below
@@ -324,15 +323,15 @@ than that of the best single image.
     \includegraphics[width=\hsize]{Figures/inj007_globe_hl_hlv.png}
     \caption{Sky maps of the pair inj007, whose images are separated by
     $2.5$ days ($11.9$ sidereal hours of Earth rotation). Left: H1+L1, on a
-    globe centered on the true position (white star), with the 90\%
+    globe centered on the true position (white star), with the 90\,\%
     credible regions of image~1 (blue, $A_{90} = 2031.5\,\mathrm{deg}^2$)
-    and image~2 (orange, $976.8\,\mathrm{deg}^2$), and the 50\% and 90\%
+    and image~2 (orange, $976.8\,\mathrm{deg}^2$), and the 50\,\% and 90\,\%
     credible regions of the joint analysis (dark and light green,
     $A_{90} = 96.6\,\mathrm{deg}^2$). Grid lines every $30^\circ$ in
     declination and 4 hours in right ascension. Right: zoom on the same
     position with H1+L1+V1 (image~1 $13.8\,\mathrm{deg}^2$, image~2
     $58.5\,\mathrm{deg}^2$, joint $9.4\,\mathrm{deg}^2$), with the H1+L1
-    joint 90\% region dashed for comparison.}
+    joint 90\,\% region dashed for comparison.}
     \label{fig:skymap_example}
 \end{figure*}
 
@@ -342,7 +341,7 @@ than that of the best single image.
     \hfill
     \includegraphics[width=0.49\hsize]{Figures/pdf_90_area.png}
     \caption[CDF and PDF of $A_{90}$]{Cumulative (left) and probability
-    density (right) distributions of the 90\% credible sky area, for the
+    density (right) distributions of the 90\,\% credible sky area, for the
     best single-image analysis and the joint analysis, across the 157
     analyzed events. The vertical dashed line marks $10\,\mathrm{deg}^2$.}
     \label{fig:cdf_pdf_area90}
@@ -411,7 +410,7 @@ for events whose single-image areas are largest to begin with.
     \includegraphics[width=0.50\hsize,trim={0 0 414bp 0},clip]{Figures/sky_area_vs_snr_hl.png}
     \hfill
     \includegraphics[width=0.452\hsize,trim={458.16bp 0 0 0},clip]{Figures/sky_area_vs_snr_hl.png}
-    \caption{90\% credible sky area versus network SNR for image~1 (left)
+    \caption{90\,\% credible sky area versus network SNR for image~1 (left)
     and image~2 (right). Blue crosses: single-image analysis; orange
     crosses: joint analysis for the same event.}
     \label{fig:area_vs_snr}
@@ -423,7 +422,7 @@ for events whose single-image areas are largest to begin with.
 We further characterize the localization using the fraction of posterior
 probability contained in the dominant IAU constellation
 \citep{SingerPrice2016}. For single-image analyses the median
-fraction in the top constellation is $41.75\,\%$ (best of the two images).
+fraction in the top constellation is $41.8\,\%$ (best of the two images).
 The joint analysis raises the median to $69.3\,\%$, with $121/157$ events
 ($77.1\,\%$) above $50\,\%$ and $49/157$ events ($31.2\,\%$) above $90\,\%$.
 
@@ -442,7 +441,8 @@ we examine directly in Sect.~\ref{sec:virgo}.
     \centering
     \includegraphics[width=\hsize]{Figures/constellation_vs_SNR_GWTC5.png}
     \caption{Probability fraction in the dominant constellation versus
-    network SNR for 104 GWTC-5 events, colored by detector network. The HL
+    network SNR for 104 GWTC-5 events, with one color and marker per
+    detector network. The HL
     subset, matching the detector configuration used in this work, is
     confined below $\sim 50\,\%$.}
     \label{fig:constellation_gwtc5}
@@ -458,7 +458,7 @@ candidate host galaxies. \citet{Hannuksela_skyloc} performed the first
 systematic study of repeated-signal localization using
 \textsc{Bayestar} \citep{SingerPrice2016} sky maps on a simulated population observed with the
 three-detector HLV network, finding roughly an order-of-magnitude reduction
-in the 90\% credible area from combining two images. Our median improvement
+in the 90\,\% credible area from combining two images. Our median improvement
 factor for H1+L1, $5.19$, is smaller. The two numbers are not directly
 comparable, because the studies differ in the detector network and its
 assumed sensitivity, in the simulated population and its selection, and in
@@ -478,7 +478,7 @@ network itself grows.
 \section{Sky localization with the H1+L1+V1 network}
 \label{sec:virgo}
 
-The results of Sect.~\ref{sec:results_hl} isolate the gain from a coherent joint
+The results of Sect.~\ref{sec:results_hl} isolate the gain from a joint
 analysis of two lensed images within a fixed two-detector network. We now ask a complementary question: how much further does sky localization improve when a third detector, Virgo, is added to the network, and how does that gain depend on the geometry of the event relative to the H1-L1 baseline and on its signal-to-noise ratio?
 
 \subsection{Event selection}
@@ -488,17 +488,17 @@ Re-running the full 157-event population with Virgo added is
 computationally prohibitive within the scope of this work. We instead
 select a stratified subsample of 40 events, designed to probe five distinct
 regimes of expected Virgo benefit, rather than drawing a random subset:
-\texttt{core} (the 16 events with the largest fractional SNR gain from
+Core (the 16 events with the largest fractional SNR gain from
 adding V1, computed with the exact inner-product SNR estimator of
-\textsc{gwsnr}; \citealt{gwsnrpythonpackageefficient}), \texttt{geom} (the 10 events for which neither lensed image
+\textsc{gwsnr}; \citealt{gwsnrpythonpackageefficient}), Geom (the 10 events for which neither lensed image
 is well aligned with the H1-L1 baseline, quantified by the angle between the
 source direction and the baseline at each image's arrival time, so that
-triangulation with H1+L1 alone is least reliable), \texttt{control} (5
+triangulation with H1+L1 alone is least reliable), Control (5
 events with low expected SNR gain and good H1-L1 alignment, included as a
-null case), \texttt{threshold} (5 events whose H1+L1 joint area sits
+null case), Threshold (5 events whose H1+L1 joint area sits
 close to the $10\,\mathrm{deg}^2$ benchmark of Sect.~\ref{sec:results_area90},
 where a modest absolute change in area has an outsized practical effect on
-follow-up feasibility), and \texttt{low-SNR} (4 events with H1+L1 network
+follow-up feasibility), and Low SNR (4 events with H1+L1 network
 SNR $\rho_{\rm HL} < 15$, among the faintest in the population, included to
 test how much Virgo can help when the signal itself is weak).
 
@@ -506,10 +506,10 @@ Figure~\ref{fig:hl_vs_hlv_snr} shows the network SNR of every event with
 and without Virgo, with the five groups highlighted. We checked that this
 selection does not leave out events likely to benefit strongly from Virgo.
 Every event in the population with a fractional SNR gain above
-$\sim 19\,\%$ belongs to \texttt{core}, and all unselected events with
+$\sim 19\,\%$ belongs to Core, and all unselected events with
 $A_{90}^{\rm joint,\,HL} > 200\,\mathrm{deg}^2$ have a Virgo SNR
 $\rho_{\rm V1} = (\rho_{\rm HLV}^2 - \rho_{\rm HL}^2)^{1/2} \lesssim 10$,
-below that of the \texttt{core} events with similar HL areas.
+below that of the Core events with similar HL areas.
 
 \begin{figure*}[htbp]
     \centering
@@ -517,8 +517,9 @@ below that of the \texttt{core} events with similar HL areas.
     \includegraphics[width=\hsize]{Figures/hl_vs_hlv_snr.png}
     \caption{Network SNR with H1+L1+V1 ($\rho_{\rm HLV}$) versus H1+L1
     ($\rho_{\rm HL}$) for the 157 events. Grey points are events not
-    selected for the Virgo analysis; colored points are the 40 events of
-    the stratified subsample, by selection group. The right panel zooms
+    selected for the Virgo analysis; colored markers are the 40 events of
+    the stratified subsample, with one color and marker per selection group.
+    The right panel zooms
     into the low-SNR end, $13 < \rho_{\rm HL} < 20$. The dashed line marks
     $\rho_{\rm HLV} = \rho_{\rm HL}$.}
     \label{fig:hl_vs_hlv_snr}
@@ -541,9 +542,9 @@ Appendix~\ref{app:virgo_table}.
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=\hsize]{Figures/hl_vs_hlv_area90_scatter.png}
-    \caption{Joint 90\% credible area with H1+L1+V1 (HLV) versus H1+L1
-    (HL), for the 40-event stratified subsample, colored by selection
-    group. The dashed line marks equal area; every point falls below it.
+    \caption{Joint 90\,\% credible area with H1+L1+V1 (HLV) versus H1+L1
+    (HL), for the 40-event stratified subsample, with one color and marker
+    per selection group. The dashed line marks equal area; every point falls below it.
     The dotted line marks $10\,\mathrm{deg}^2$.}
     \label{fig:hl_vs_hlv_scatter}
 \end{figure}
@@ -553,18 +554,18 @@ Appendix~\ref{app:virgo_table}.
     \includegraphics[width=\hsize]{Figures/hl_vs_hlv_if_by_group.png}
     \caption{Improvement factor from adding Virgo,
     $\mathrm{IF}_{\rm Virgo} = A_{90}^{\rm joint,\,HL}/A_{90}^{\rm joint,\,HLV}$,
-    for each event of the Virgo subsample, grouped by selection category.
+    for each event of the Virgo subsample, grouped by selection group.
     Horizontal bars mark the group medians; the dashed line marks no
     improvement.}
     \label{fig:hl_vs_hlv_if}
 \end{figure}
 
-Figure~\ref{fig:hl_vs_hlv_scatter} shows the joint 90\% credible area with
+Figure~\ref{fig:hl_vs_hlv_scatter} shows the joint 90\,\% credible area with
 HLV against the same quantity with HL, for all 40 events. Every event falls
 below the diagonal: adding Virgo improves the localization of every event
 in the subsample, with no exceptions. The per-event improvement factor,
 $\mathrm{IF}_{\rm Virgo} \equiv A_{90}^{\rm joint,\,HL}/A_{90}^{\rm joint,\,HLV}$,
-has a median of $11.5$ across the subsample (range $2.4$-$93.8$), and the
+has a median of $11.5$ across the subsample (range $2.4$--$93.8$), and the
 median joint area drops from $109.0\,\mathrm{deg}^2$ (HL) to
 $10.0\,\mathrm{deg}^2$ (HLV). Twenty of the 40 events ($50\,\%$) fall below
 the $10\,\mathrm{deg}^2$ benchmark with Virgo, compared to a single event
@@ -580,27 +581,27 @@ constellation boundary.
 
 Figure~\ref{fig:hl_vs_hlv_slopechart} in Appendix~\ref{app:virgo_table}
 shows the same comparison per event, as a slope chart grouped by selection
-category, and
+group, and
 Fig.~\ref{fig:hl_vs_hlv_if} summarizes the resulting improvement factors by
 group (see also Table~\ref{tab:virgo_groups}). The gain is clearly
-heterogeneous across groups: the \texttt{core} and \texttt{geom} groups,
+heterogeneous across groups: the Core and Geom groups,
 selected respectively for high expected SNR gain and for poor H1-L1
 geometric alignment, show the largest improvements (median
-$\mathrm{IF}_{\rm Virgo} = 14.6$ and $21.8$), while the \texttt{control}
+$\mathrm{IF}_{\rm Virgo} = 14.6$ and $21.8$), while the Control
 group, selected as a null case of low SNR gain and favorable H1-L1
-alignment, shows the smallest (median $3.4$). The \texttt{threshold} group,
+alignment, shows the smallest (median $3.4$). The Threshold group,
 selected independently of either criterion, falls in between (median
 $9.2$). This ordering confirms that the selection criteria used to build the
 subsample track the physical drivers of the Virgo gain: events that are
 geometrically degenerate under H1+L1, or that happen to be loud in Virgo,
 benefit the most, while events already well constrained by H1+L1
 triangulation gain comparatively little from a third detector. The
-\texttt{low-SNR} group (median $7.7$) does not fit this simple ordering; we
+Low SNR group (median $7.7$) does not fit this simple ordering; we
 discuss it in Sect.~\ref{sec:virgo_lowsnr}.
 
 \begin{table}[htbp]
 \centering
-\caption{Joint 90\% credible area and Virgo improvement factor by
+\caption{Joint 90\,\% credible area and Virgo improvement factor by
 selection group.}
 \label{tab:virgo_groups}
 \begin{tabular}{lrrrrrr}
@@ -620,7 +621,7 @@ All       & 40 & 109.0 & 10.0 & 11.5 & 1 & 20 \\
 \hline
 \end{tabular}
 \tablefoot{A tilde denotes the group median. $\tilde{A}_{90}$ is the
-median joint 90\% credible area with each network, and $N_{<10}$ the number
+median joint 90\,\% credible area with each network, and $N_{<10}$ the number
 of events with a joint area below $10\,\mathrm{deg}^2$.}
 \end{table}
 
@@ -630,7 +631,7 @@ of events with a joint area below $10\,\mathrm{deg}^2$.}
 \begin{figure*}[htbp]
     \centering
     \includegraphics[width=\hsize]{Figures/img1_vs_img2_joint_colored.png}
-    \caption{90\% credible area of image~2 versus image~1, with H1+L1 (left)
+    \caption{90\,\% credible area of image~2 versus image~1, with H1+L1 (left)
     and H1+L1+V1 (right), for the 40 events of the Virgo subsample. Marker
     shape indicates the selection group, and color the ratio of the joint
     area to the best single-image area (darker means a smaller gain from
@@ -640,27 +641,27 @@ of events with a joint area below $10\,\mathrm{deg}^2$.}
     \label{fig:img1_vs_img2}
 \end{figure*}
 
-The \texttt{low-SNR} group was included as a second null case: with
+The Low SNR group was included as a second null case: with
 $\rho_{\rm HL} < 15$, these events carry little signal in Virgo, and we
 expected the gain from adding V1 to be small. Its median improvement
 factor, $\mathrm{IF}_{\rm Virgo} = 7.7$, is nevertheless larger than that
-of the \texttt{control} group ($3.4$). The reason is that
+of the Control group ($3.4$). The reason is that
 $\mathrm{IF}_{\rm Virgo}$ is a ratio, and it grows with the HL area it
-starts from. The \texttt{low-SNR} events start from large HL areas
+starts from. The Low SNR events start from large HL areas
 ($170$--$601\,\mathrm{deg}^2$, median $271\,\mathrm{deg}^2$), while the
-\texttt{control} events start from small ones ($13$--$91\,\mathrm{deg}^2$,
+Control events start from small ones ($13$--$91\,\mathrm{deg}^2$,
 median $36\,\mathrm{deg}^2$), which leave much less room for improvement.
 The two groups therefore cannot be compared directly.
 
 Comparing events at similar HL area instead reveals the expected effect of
-a low SNR (Fig.~\ref{fig:hl_vs_hlv_scatter}). The 12 \texttt{core} and
-\texttt{geom} events whose HL areas fall in the same range as the
-\texttt{low-SNR} group ($170$-$601\,\mathrm{deg}^2$) have a median
-$\mathrm{IF}_{\rm Virgo} = 22.5$ (range $6.0$-$68.6$), and all four
-\texttt{low-SNR} events ($3.6$-$10.4$) lie below 11 of these 12. Since the
-\texttt{low-SNR} group contains only four events, and the comparison range is set by those same events, we read this as a clear trend rather than a precise measurement.
+a low SNR (Fig.~\ref{fig:hl_vs_hlv_scatter}). The 12 Core and
+Geom events whose HL areas fall in the same range as the
+Low SNR group ($170$--$601\,\mathrm{deg}^2$) have a median
+$\mathrm{IF}_{\rm Virgo} = 22.5$ (range $6.0$--$68.6$), and all four
+Low SNR events ($3.6$--$10.4$) lie below 11 of these 12. Since the
+Low SNR group contains only four events, and the comparison range is set by those same events, we read this as a clear trend rather than a precise measurement.
 
-For follow-up, what matters is the final area rather than the factor by which it shrinks. None of the four \texttt{low-SNR} events reaches the $10\,\mathrm{deg}^2$ benchmark with HLV: their joint areas remain between $16$ and $83\,\mathrm{deg}^2$ (median $55\,\mathrm{deg}^2$), whereas half of the subsample, including all five \texttt{threshold} events and 7 of the 10 \texttt{geom} events, falls below it (Table~\ref{tab:virgo_groups}). For faint lensed pairs, adding Virgo still shrinks the sky area by a sizeable
+For follow-up, what matters is the final area rather than the factor by which it shrinks. None of the four Low SNR events reaches the $10\,\mathrm{deg}^2$ benchmark with HLV: their joint areas remain between $16$ and $83\,\mathrm{deg}^2$ (median $55\,\mathrm{deg}^2$), whereas half of the subsample, including all five Threshold events and 7 of the 10 Geom events, falls below it (Table~\ref{tab:virgo_groups}). For faint lensed pairs, adding Virgo still shrinks the sky area by a sizeable
 factor, but less than for louder events with similar HL areas, and the final area remains too large for efficient follow-up with wide-field telescopes.
 
 \subsection{Gain from the joint analysis within the three-detector network}
@@ -704,7 +705,7 @@ different arrival time and antenna-pattern orientation, is partially
 subsumed once a third detector already provides that information directly.
 The lensed-pair technique and a richer detector network are therefore
 complementary rather than redundant: the former matters most precisely in
-the regime probed by the \texttt{geom} group, where the detector network
+the regime probed by the Geom group, where the detector network
 alone is geometrically degenerate, and its marginal contribution shrinks,
 without vanishing, as the network's own triangulation power increases.
 
@@ -775,32 +776,50 @@ $|\delta| > 41.8^\circ$, all of them with $65^\circ \le |\delta| \le 81^\circ$.
     sources whose true position lies inside the credible region, as a
     function of the credible level, for image~1, image~2, and the joint
     analysis. The dashed line is perfect calibration and the grey band its
-    90\% binomial interval for 157 sources. Bottom: fraction of true
-    positions inside the 90\% credible region in three declination bands of
-    equal area, with 68\% binomial error bars. The dashed line marks 0.9.}
+    90\,\% binomial interval for 157 sources. Bottom: fraction of true
+    positions inside the 90\,\% credible region in three declination bands of
+    equal area, with 68\,\% binomial error bars. The dashed line marks 0.9.}
     \label{fig:calibration}
 \end{figure}
 
 For one of these pairs ($\delta = +76^\circ$), repeating the single-image
 analysis on the same data with 3000 instead of 1000 live points and longer
 random walks still leaves the true position outside the 90\,\% credible
-region. We then repeated this analysis, together with five other
-single-image analyses of sources near the poles whose maps miss the true
-position (five first images and one second image in total, with
-$65^\circ \le |\delta| \le 81^\circ$), on the same data, changing only the
-coordinates in which the sampler explores the sky: the zenith and azimuth
-angles relative to the axis joining H1 and L1, and the arrival time at H1
-\citep{bilby_pipe_paper}. The likelihood is the same and the prior on the
-sky is still isotropic. In all six cases these runs place samples on the
-part of the ring (Sect.~\ref{sec:antenna_pattern}) that passes close to
-the pole, with likelihoods close to the highest found anywhere on the sky
-and higher than that of any sample the runs in right ascension and
-declination placed there. The true position then lies inside the
-90\,\% credible region in five of the six cases and at the 92\,\% level in
-the sixth, and the 90\,\% areas grow by factors between $1.2$ and $2.2$.
-For these sources, the deficit therefore comes from how the sampler
-explores the sky in right ascension and declination, and their maps are
-too small.
+region. We therefore repeated the single-image analyses of both images of
+all 26 sources with $|\delta| > 60^\circ$ (52 analyses) on the same data,
+changing only the coordinates in which the sampler explores the sky: the
+zenith and azimuth angles relative to the axis joining H1 and L1, and the
+arrival time at H1 \citep{bilby_pipe_paper}. The likelihood is the same and
+the prior on the sky is still isotropic, and the sky maps are made as in
+Sect.~\ref{sec:skymaps}. With these coordinates the true position lies
+inside the 90\,\% credible region in 46 of the 52 maps, compared with 26 of
+52 when the sky is sampled in right ascension and declination, and with
+45--49 expected for calibrated maps (68\,\% binomial interval;
+Fig.~\ref{fig:polar_h1l1}, top). Twenty maps
+change from missing to containing the true position and none the other
+way. The 90\,\% areas grow in all 52 maps, by a median factor of $1.33$
+(range $1.02$--$2.21$; Fig.~\ref{fig:polar_h1l1}, bottom). For these sources, the deficit therefore comes from
+how the sampler explores the sky in right ascension and declination, and
+their maps are too small. At lower credible levels the new maps still
+contain the true position less often than expected (17 of 52 inside the
+50\,\% credible region, against 26). The joint analyses were not repeated
+in these coordinates.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\hsize]{Figures/polar_h1l1_frame.png}
+    \caption{Single-image sky maps of the 26 sources with $|\delta| > 60^\circ$
+    (both images, 52 maps), with the sky sampled in right ascension and
+    declination, $(\alpha, \delta)$, as in the rest of this work, and in the
+    H1L1 frame. Top: fraction of maps whose true position lies inside the
+    credible region, as a function of the credible level, as in
+    Fig.~\ref{fig:calibration}. The grey band is the 90\,\% binomial interval
+    for 52 maps, and the percentages in the legend are the fractions of maps
+    that contain the true position in the 90\,\% credible region. Bottom:
+    90\,\% credible area with the H1L1 frame against that with
+    $(\alpha, \delta)$. The dashed line marks equal areas.}
+    \label{fig:polar_h1l1}
+\end{figure}
 
 Because the deficit is similar for the single-image and joint
 maps, it affects the improvement factors of Sect.~\ref{sec:results_hl}, which are ratios
@@ -816,7 +835,7 @@ essentially unchanged.
 \label{app:virgo_table}
 
 Table~\ref{tab:virgo_subsample} lists, for each of the 40 events analyzed
-with H1+L1+V1 (Sect.~\ref{sec:virgo}), the selection group, the joint 90\%
+with H1+L1+V1 (Sect.~\ref{sec:virgo}), the selection group, the joint 90\,\%
 credible area with H1+L1 (HL) and H1+L1+V1 (HLV), the per-event improvement
 factor from adding Virgo to the joint analysis ($\mathrm{IF}_{\rm Virgo}$),
 and the improvement factor from combining the two lensed images within each
@@ -828,9 +847,9 @@ shows the joint areas of each event with both networks.
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.5\hsize]{Figures/hl_vs_hlv_area90_slopechart.png}
-    \caption{Joint 90\% credible area for each of the 40 events, with H1+L1
+    \caption{Joint 90\,\% credible area for each of the 40 events, with H1+L1
     (open markers) and H1+L1+V1 (filled markers), grouped by selection
-    category. The dotted line marks $10\,\mathrm{deg}^2$.}
+    group. The dotted line marks $10\,\mathrm{deg}^2$.}
     \label{fig:hl_vs_hlv_slopechart}
 \end{figure}
 

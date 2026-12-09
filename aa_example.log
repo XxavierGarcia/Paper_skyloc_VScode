@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.27)  30 NOV 2026 20:28
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.27)  9 DEC 2026 13:24
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -711,88 +711,88 @@ Class aa Warning: Around 329 words in the abstract instead of 300 (max). You sho
 
 IMPORTANT 
 
-LaTeX Font Info:    Trying to load font information for TS1+txr on input line 83.
+LaTeX Font Info:    Trying to load font information for TS1+txr on input line 81.
 (/usr/share/texlive/texmf-dist/tex/latex/txfonts/ts1txr.fd
 File: ts1txr.fd 2000/12/15 v3.1
 )
-LaTeX Font Info:    Trying to load font information for OT1+txr on input line 83.
+LaTeX Font Info:    Trying to load font information for OT1+txr on input line 81.
  (/usr/share/texlive/texmf-dist/tex/latex/txfonts/ot1txr.fd
 File: ot1txr.fd 2000/12/15 v3.1
 )
-LaTeX Font Info:    Trying to load font information for U+txsya on input line 83.
+LaTeX Font Info:    Trying to load font information for U+txsya on input line 81.
  (/usr/share/texlive/texmf-dist/tex/latex/txfonts/utxsya.fd
 File: utxsya.fd 2000/12/15 v3.1
 )
-LaTeX Font Info:    Trying to load font information for U+txsyb on input line 83.
+LaTeX Font Info:    Trying to load font information for U+txsyb on input line 81.
  (/usr/share/texlive/texmf-dist/tex/latex/txfonts/utxsyb.fd
 File: utxsyb.fd 2000/12/15 v3.1
 )
-LaTeX Font Info:    Trying to load font information for U+txmia on input line 83.
+LaTeX Font Info:    Trying to load font information for U+txmia on input line 81.
  (/usr/share/texlive/texmf-dist/tex/latex/txfonts/utxmia.fd
 File: utxmia.fd 2000/12/15 v3.1
 )
-LaTeX Font Info:    Trying to load font information for U+txsyc on input line 83.
+LaTeX Font Info:    Trying to load font information for U+txsyc on input line 81.
  (/usr/share/texlive/texmf-dist/tex/latex/txfonts/utxsyc.fd
 File: utxsyc.fd 2000/12/15 v3.1
 )
-LaTeX Font Info:    Trying to load font information for T1+txss on input line 83.
+LaTeX Font Info:    Trying to load font information for T1+txss on input line 81.
  (/usr/share/texlive/texmf-dist/tex/latex/txfonts/t1txss.fd
 File: t1txss.fd 2000/12/15 v3.1
 )
 LaTeX Font Info:    Font shape `T1/txss/m/n' will be
-(Font)              scaled to size 16.41594pt on input line 83.
+(Font)              scaled to size 16.41594pt on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/b/n' in size <17.28> not available
-(Font)              Font shape `T1/txss/bx/n' tried instead on input line 83.
+(Font)              Font shape `T1/txss/bx/n' tried instead on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/bx/n' will be
-(Font)              scaled to size 16.41594pt on input line 83.
+(Font)              scaled to size 16.41594pt on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/b/n' in size <12> not available
-(Font)              Font shape `T1/txss/bx/n' tried instead on input line 83.
+(Font)              Font shape `T1/txss/bx/n' tried instead on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/bx/n' will be
-(Font)              scaled to size 11.39996pt on input line 83.
+(Font)              scaled to size 11.39996pt on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/m/n' will be
-(Font)              scaled to size 8.54997pt on input line 83.
+(Font)              scaled to size 8.54997pt on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/b/n' in size <9> not available
-(Font)              Font shape `T1/txss/bx/n' tried instead on input line 83.
+(Font)              Font shape `T1/txss/bx/n' tried instead on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/bx/n' will be
-(Font)              scaled to size 8.54997pt on input line 83.
+(Font)              scaled to size 8.54997pt on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/m/it' in size <9> not available
-(Font)              Font shape `T1/txss/m/sl' tried instead on input line 83.
+(Font)              Font shape `T1/txss/m/sl' tried instead on input line 81.
 LaTeX Font Info:    Font shape `T1/txss/m/sl' will be
-(Font)              scaled to size 8.54997pt on input line 83.
-LaTeX Font Info:    Trying to load font information for T1+txtt on input line 83.
+(Font)              scaled to size 8.54997pt on input line 81.
+LaTeX Font Info:    Trying to load font information for T1+txtt on input line 81.
  (/usr/share/texlive/texmf-dist/tex/latex/txfonts/t1txtt.fd
 File: t1txtt.fd 2000/12/15 v3.1
 )
 LaTeX Font Info:    Font shape `T1/txss/m/n' will be
-(Font)              scaled to size 10.40245pt on input line 86.
+(Font)              scaled to size 10.40245pt on input line 84.
 LaTeX Font Info:    Font shape `T1/txss/b/n' in size <10.95> not available
-(Font)              Font shape `T1/txss/bx/n' tried instead on input line 86.
+(Font)              Font shape `T1/txss/bx/n' tried instead on input line 84.
 LaTeX Font Info:    Font shape `T1/txss/bx/n' will be
-(Font)              scaled to size 10.40245pt on input line 86.
+(Font)              scaled to size 10.40245pt on input line 84.
 LaTeX Font Info:    Font shape `T1/txss/m/n' will be
-(Font)              scaled to size 6.64998pt on input line 86.
+(Font)              scaled to size 6.64998pt on input line 84.
 
-Underfull \hbox (badness 10000) in paragraph at lines 89--106
+Underfull \hbox (badness 10000) in paragraph at lines 87--104
 \T1/txr/m/n/10 Since the first de-tec-tion of grav-i-ta-tional waves
  []
 
 
-Underfull \hbox (badness 6332) in paragraph at lines 89--106
+Underfull \hbox (badness 6332) in paragraph at lines 87--104
 \T1/txr/m/n/10 (GWs) from a bi-nary black hole merger ([][][][][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 89--106
+Underfull \hbox (badness 10000) in paragraph at lines 87--104
 [][]\T1/txr/m/n/10 2016[][]), the net-work formed by the Ad-vanced LIGO
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 89--106
+Underfull \hbox (badness 10000) in paragraph at lines 87--104
 \T1/txr/m/n/10 ([][][][][] [][]2015[][]), Ad-vanced
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 89--106
+Underfull \hbox (badness 10000) in paragraph at lines 87--104
 \T1/txr/m/n/10 merger can-di-dates ([][][][][]
  []
 
@@ -801,119 +801,30 @@ Underfull \hbox (badness 10000) in paragraph at lines 89--106
 
 ]
 LaTeX Font Info:    Font shape `T1/txss/m/n' will be
-(Font)              scaled to size 9.49997pt on input line 168.
+(Font)              scaled to size 9.49997pt on input line 167.
 LaTeX Font Info:    Font shape `T1/txss/m/it' in size <10> not available
-(Font)              Font shape `T1/txss/m/sl' tried instead on input line 168.
+(Font)              Font shape `T1/txss/m/sl' tried instead on input line 167.
 LaTeX Font Info:    Font shape `T1/txss/m/sl' will be
-(Font)              scaled to size 9.49997pt on input line 168.
- [2]
-<Figures/inj007_globe_hl_hlv.png, id=253, 946.737pt x 425.6703pt>
+(Font)              scaled to size 9.49997pt on input line 167.
+
+Underfull \hbox (badness 1033) in paragraph at lines 277--278
+\T1/txr/m/n/10 by the joint anal-y-sis of strongly lensed im-age pairs, rel-a-
+ []
+
+[2]
+<Figures/inj007_globe_hl_hlv.png, id=254, 946.737pt x 425.6703pt>
 File: Figures/inj007_globe_hl_hlv.png Graphic file (type png)
 <use Figures/inj007_globe_hl_hlv.png>
-Package pdftex.def Info: Figures/inj007_globe_hl_hlv.png  used on input line 324.
+Package pdftex.def Info: Figures/inj007_globe_hl_hlv.png  used on input line 323.
 (pdftex.def)             Requested size: 523.5307pt x 235.39893pt.
-<Figures/cdf_90_area.png, id=255, 477.9456pt x 333.4056pt>
+<Figures/cdf_90_area.png, id=256, 477.9456pt x 333.4056pt>
 File: Figures/cdf_90_area.png Graphic file (type png)
 <use Figures/cdf_90_area.png>
-Package pdftex.def Info: Figures/cdf_90_area.png  used on input line 341.
+Package pdftex.def Info: Figures/cdf_90_area.png  used on input line 340.
 (pdftex.def)             Requested size: 256.53291pt x 178.95273pt.
-<Figures/pdf_90_area.png, id=256, 477.9456pt x 333.4056pt>
+<Figures/pdf_90_area.png, id=257, 477.9456pt x 333.4056pt>
 File: Figures/pdf_90_area.png Graphic file (type png)
 <use Figures/pdf_90_area.png>
-Package pdftex.def Info: Figures/pdf_90_area.png  used on input line 343.
+Package pdftex.def Info: Figures/pdf_90_area.png  used on input line 342.
 (pdftex.def)             Requested size: 256.53291pt x 178.95273pt.
-<Figures/if_joint_vs_earth_rotation.png, id=261, 255.8358pt x 191.7564pt>
-File: Figures/if_joint_vs_earth_rotation.png Graphic file (type png)
-<use Figures/if_joint_vs_earth_rotation.png>
-Package pdftex.def Info: Figures/if_joint_vs_earth_rotation.png  used on input line 386.
-(pdftex.def)             Requested size: 256.0748pt x 191.95193pt.
-<Figures/sky_area_vs_snr_hl.png, id=264, 875.4306pt x 333.4056pt>
-File: Figures/sky_area_vs_snr_hl.png Graphic file (type png)
-<use Figures/sky_area_vs_snr_hl.png>
-Package pdftex.def Info: Figures/sky_area_vs_snr_hl.png  used on input line 411.
-(pdftex.def)             Requested size: 261.76535pt x 189.77353pt.
-File: Figures/sky_area_vs_snr_hl.png Graphic file (type png)
-<use Figures/sky_area_vs_snr_hl.png>
-Package pdftex.def Info: Figures/sky_area_vs_snr_hl.png  used on input line 413.
-(pdftex.def)             Requested size: 236.6337pt x 189.85492pt.
-
-Underfull \hbox (badness 7238) in paragraph at lines 430--440
-[]\T1/txr/m/n/10 Comparing against the pub-lished sky maps of the
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 430--440
-\T1/txr/m/n/10 104 GWTC-5 can-di-dates with a false-alarm rate be-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 430--440
-\T1/txr/m/n/10 low $\OT1/txr/m/n/10 1 [][]$\T1/txr/m/n/10 , for which source prop-er-ties are re-ported
- []
-
-
-Underfull \hbox (badness 7047) in paragraph at lines 430--440
-\T1/txr/m/n/10 ([][][][][] [][]2026a[][],[][]b[][]), we find
- []
-
-
-Underfull \hbox (badness 1173) in paragraph at lines 430--440
-\T1/txr/m/n/10 that the joint lensed-pair anal-y-sis with only two de-tec-tors
- []
-
-<Figures/constellation_vs_SNR_GWTC5.png, id=274, 477.9456pt x 333.4056pt>
-File: Figures/constellation_vs_SNR_GWTC5.png Graphic file (type png)
-<use Figures/constellation_vs_SNR_GWTC5.png>
-Package pdftex.def Info: Figures/constellation_vs_SNR_GWTC5.png  used on input line 443.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
-
-Underfull \hbox (badness 1931) in paragraph at lines 454--477
-\T1/txr/m/n/10 events ob-served by the full LIGO/Virgo/KAGRA net-work
- []
-
-
-Underfull \hbox (badness 1275) in paragraph at lines 454--477
-[][]\T1/txr/m/n/10 2016[][]) sky maps on a sim-u-lated pop-u-la-tion ob-served with
- []
-
-[3]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [4 <./Figures/inj007_globe_hl_hlv.png> <./Figures/cdf_90_area.png> <./Figures/pdf_90_area.png>]
-<Figures/hl_vs_hlv_snr.png, id=309, 947.7006pt x 333.4056pt>
-File: Figures/hl_vs_hlv_snr.png Graphic file (type png)
-<use Figures/hl_vs_hlv_snr.png>
-Package pdftex.def Info: Figures/hl_vs_hlv_snr.png  used on input line 517.
-(pdftex.def)             Requested size: 523.5307pt x 184.18253pt.
-
-Underfull \hbox (badness 1817) in paragraph at lines 527--537
-\T1/txr/m/n/10 net-work, us-ing the Virgo O5 low-sensitivity de-sign curve
- []
-
-<Figures/hl_vs_hlv_area90_scatter.png, id=314, 477.9456pt x 333.4056pt>
-File: Figures/hl_vs_hlv_area90_scatter.png Graphic file (type png)
-<use Figures/hl_vs_hlv_area90_scatter.png>
-Package pdftex.def Info: Figures/hl_vs_hlv_area90_scatter.png  used on input line 543.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
-<Figures/hl_vs_hlv_if_by_group.png, id=315, 477.9456pt x 333.4056pt>
-File: Figures/hl_vs_hlv_if_by_group.png Graphic file (type png)
-<use Figures/hl_vs_hlv_if_by_group.png>
-Package pdftex.def Info: Figures/hl_vs_hlv_if_by_group.png  used on input line 553.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
-
-Underfull \hbox (badness 1412) in paragraph at lines 558--558
-[]\T1/txr/m/n/10 Fig. 8: |Im-prove-ment fac-tor from adding Virgo, $[][] \OT1/txr/m/n/10 =
- []
-
-
-Underfull \hbox (badness 1331) in paragraph at lines 558--558
-\OML/txmi/m/it/10 A[]=A[]$\T1/txr/m/n/10 , for each event of the Virgo sub-sam-ple,
- []
-
-LaTeX Font Info:    Font shape `T1/txr/b/n' in size <9> not available
-(Font)              Font shape `T1/txr/bx/n' tried instead on input line 624.
-<Figures/img1_vs_img2_joint_colored.png, id=323, 947.4597pt x 355.0866pt>
-File: Figures/img1_vs_img2_joint_colored.png Graphic file (type png)
-<use Figures/img1_vs_img2_joint_colored.png>
-Package pdftex.def Info: Figures/img1_vs_img2_joint_colored.png  used on input line 632.
-(pdftex.def)             Requested size: 523.5307pt
+<Figures/if_joint_vs_earth_rotation.png, id=262, 255.8358pt x 191.7564p
