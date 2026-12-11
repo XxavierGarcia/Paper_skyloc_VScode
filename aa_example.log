@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.27)  9 DEC 2026 13:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.11)  11 DEC 2026 12:52
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -827,4 +827,98 @@ File: Figures/pdf_90_area.png Graphic file (type png)
 <use Figures/pdf_90_area.png>
 Package pdftex.def Info: Figures/pdf_90_area.png  used on input line 342.
 (pdftex.def)             Requested size: 256.53291pt x 178.95273pt.
-<Figures/if_joint_vs_earth_rotation.png, id=262, 255.8358pt x 191.7564p
+<Figures/if_joint_vs_earth_rotation.png, id=262, 255.8358pt x 191.7564pt>
+File: Figures/if_joint_vs_earth_rotation.png Graphic file (type png)
+<use Figures/if_joint_vs_earth_rotation.png>
+Package pdftex.def Info: Figures/if_joint_vs_earth_rotation.png  used on input line 385.
+(pdftex.def)             Requested size: 256.0748pt x 191.95193pt.
+<Figures/sky_area_vs_snr_hl.png, id=265, 875.4306pt x 333.4056pt>
+File: Figures/sky_area_vs_snr_hl.png Graphic file (type png)
+<use Figures/sky_area_vs_snr_hl.png>
+Package pdftex.def Info: Figures/sky_area_vs_snr_hl.png  used on input line 410.
+(pdftex.def)             Requested size: 261.76535pt x 189.77353pt.
+File: Figures/sky_area_vs_snr_hl.png Graphic file (type png)
+<use Figures/sky_area_vs_snr_hl.png>
+Package pdftex.def Info: Figures/sky_area_vs_snr_hl.png  used on input line 412.
+(pdftex.def)             Requested size: 236.6337pt x 189.85492pt.
+
+Underfull \hbox (badness 7238) in paragraph at lines 429--439
+[]\T1/txr/m/n/10 Comparing against the pub-lished sky maps of the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--439
+\T1/txr/m/n/10 104 GWTC-5 can-di-dates with a false-alarm rate be-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--439
+\T1/txr/m/n/10 low $\OT1/txr/m/n/10 1 [][]$\T1/txr/m/n/10 , for which source prop-er-ties are re-ported
+ []
+
+
+Underfull \hbox (badness 7047) in paragraph at lines 429--439
+\T1/txr/m/n/10 ([][][][][] [][]2026a[][],[][]b[][]), we find
+ []
+
+
+Underfull \hbox (badness 1173) in paragraph at lines 429--439
+\T1/txr/m/n/10 that the joint lensed-pair anal-y-sis with only two de-tec-tors
+ []
+
+<Figures/constellation_vs_SNR_GWTC5.png, id=275, 477.9456pt x 333.4056pt>
+File: Figures/constellation_vs_SNR_GWTC5.png Graphic file (type png)
+<use Figures/constellation_vs_SNR_GWTC5.png>
+Package pdftex.def Info: Figures/constellation_vs_SNR_GWTC5.png  used on input line 442.
+(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
+
+Underfull \hbox (badness 1931) in paragraph at lines 454--477
+\T1/txr/m/n/10 events ob-served by the full LIGO/Virgo/KAGRA net-work
+ []
+
+
+Underfull \hbox (badness 1275) in paragraph at lines 454--477
+[][]\T1/txr/m/n/10 2016[][]) sky maps on a sim-u-lated pop-u-la-tion ob-served with
+ []
+
+[3]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [4 <./Figures/inj007_globe_hl_hlv.png> <./Figures/cdf_90_area.png> <./Figures/pdf_90_area.png>]
+<Figures/hl_vs_hlv_snr.png, id=309, 947.7006pt x 333.4056pt>
+File: Figures/hl_vs_hlv_snr.png Graphic file (type png)
+<use Figures/hl_vs_hlv_snr.png>
+Package pdftex.def Info: Figures/hl_vs_hlv_snr.png  used on input line 517.
+(pdftex.def)             Requested size: 523.5307pt x 184.18253pt.
+
+Underfull \hbox (badness 1817) in paragraph at lines 528--538
+\T1/txr/m/n/10 net-work, us-ing the Virgo O5 low-sensitivity de-sign curve
+ []
+
+<Figures/hl_vs_hlv_area90_scatter.png, id=314, 477.9456pt x 333.4056pt>
+File: Figures/hl_vs_hlv_area90_scatter.png Graphic file (type png)
+<use Figures/hl_vs_hlv_area90_scatter.png>
+Package pdftex.def Info: Figures/hl_vs_hlv_area90_scatter.png  used on input line 544.
+(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
+<Figures/hl_vs_hlv_if_by_group.png, id=315, 477.9456pt x 333.4056pt>
+File: Figures/hl_vs_hlv_if_by_group.png Graphic file (type png)
+<use Figures/hl_vs_hlv_if_by_group.png>
+Package pdftex.def Info: Figures/hl_vs_hlv_if_by_group.png  used on input line 554.
+(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
+
+Underfull \hbox (badness 1412) in paragraph at lines 559--559
+[]\T1/txr/m/n/10 Fig. 8: |Im-prove-ment fac-tor from adding Virgo, $[][] \OT1/txr/m/n/10 =
+ []
+
+
+Underfull \hbox (badness 1331) in paragraph at lines 559--559
+\OML/txmi/m/it/10 A[]=A[]$\T1/txr/m/n/10 , for each event of the Virgo sub-sam-ple,
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Font Info:    Font shape `T1/txr/b/n' in size <9> not available
+(Font)              Font shape `T1/txr/bx/n' tried instead on input line 625.
+<Figures/img1_vs_img2_joint_colored.png, id=323, 947.4597pt x 355.0866pt>
+File: Figures/img1_vs_img2_joint_c
