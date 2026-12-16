@@ -4,44 +4,44 @@ The top-level auxiliary file: aa_example.aux
 The style file: Bibtex/aa.bst
 Database file #1: references.bib
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
-You've used 37 entries,
+You've used 38 entries,
             3039 wiz_defined-function locations,
-            922 strings with 12987 characters,
-and the built_in function-call counts, 20842 in all, are:
-= -- 1718
-> -- 1753
+            929 strings with 13237 characters,
+and the built_in function-call counts, 21413 in all, are:
+= -- 1763
+> -- 1802
 < -- 17
-+ -- 592
-- -- 549
-* -- 1791
-:= -- 3803
-add.period$ -- 37
-call.type$ -- 37
-change.case$ -- 320
-chr.to.int$ -- 35
-cite$ -- 37
-duplicate$ -- 676
-empty$ -- 1067
-format.name$ -- 649
-if$ -- 4180
++ -- 608
+- -- 564
+* -- 1844
+:= -- 3906
+add.period$ -- 38
+call.type$ -- 38
+change.case$ -- 329
+chr.to.int$ -- 36
+cite$ -- 38
+duplicate$ -- 695
+empty$ -- 1096
+format.name$ -- 667
+if$ -- 4293
 int.to.chr$ -- 3
 int.to.str$ -- 1
-missing$ -- 35
-newline$ -- 115
-num.names$ -- 148
-pop$ -- 299
+missing$ -- 36
+newline$ -- 118
+num.names$ -- 152
+pop$ -- 308
 preamble$ -- 1
-purify$ -- 320
+purify$ -- 329
 quote$ -- 0
-skip$ -- 712
+skip$ -- 731
 stack$ -- 0
-substring$ -- 1091
+substring$ -- 1121
 swap$ -- 5
 text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 333
+type$ -- 342
 warning$ -- 0
-while$ -- 146
+while$ -- 150
 width$ -- 0
-write$ -- 370
+write$ -- 380

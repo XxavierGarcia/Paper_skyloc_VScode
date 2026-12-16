@@ -1,4 +1,4 @@
-\begin{thebibliography}{37}
+\begin{thebibliography}{38}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 
 \bibitem[{Abbott {et~al.}(2016)Abbott, Abbott, Abbott, Abernathy, Acernese, Ackley, {et~al.}}]{GW150914}
@@ -24,6 +24,9 @@ Ashton, G., H{\"u}bner, M., Lasky, P.~D., {et~al.} 2019, The Astrophysical Journ
 
 \bibitem[{Chen {et~al.}(2025)Chen, Yu, Lu, \& Guo}]{Chen_2025}
 Chen, Z., Yu, Q., Lu, Y., \& Guo, X. 2025, The Astrophysical Journal Letters, 993, L57
+
+\bibitem[{Colleoni {et~al.}(2025)Colleoni, Vidal, Garc{\'\i}a-Quir{\'o}s, Ak{\c{c}}ay, \& Bera}]{Colleoni:2024knd}
+Colleoni, M., Vidal, F. A.~R., Garc{\'\i}a-Quir{\'o}s, C., Ak{\c{c}}ay, S., \& Bera, S. 2025, Phys. Rev. D, 111, 104019
 
 \bibitem[{Dai {et~al.}(2017)Dai, Venumadhav, \& Sigurdson}]{population_lensing}
 Dai, L., Venumadhav, T., \& Sigurdson, K. 2017, Phys. Rev. D, 95, 044011

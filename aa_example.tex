@@ -174,10 +174,11 @@ We generate a population of strongly lensed binary black holes with
 \citep{phurailatpam2026lerlvkligovirgokagracollaboration}, using its default
 source and lens models: galaxy-scale lenses described by an elliptical
 power law with external shear \citep{Tessore2015}, in the geometric optics
-regime. Signal-to-noise ratios (SNRs) are computed, using \textsc{gwsnr}; \citealt{gwsnrpythonpackageefficient}, for the H1+L1 network
+regime. Signal-to-noise ratios (SNRs) are computed with \textsc{gwsnr}
+\citep{gwsnrpythonpackageefficient} for the H1+L1 network
 with the projected O5a sensitivity \citep{O5PSD} and the
-\texttt{IMRPhenomXPHM} waveform model \citep{IMRPhenomXPHM} %## cite the new version XPHM
-, allowing for precessing spins. We draw events
+\texttt{IMRPhenomXPHM} waveform model \citep{IMRPhenomXPHM,Colleoni:2024knd},
+allowing for precessing spins. We draw events
 until 500 of them have at least two images with network SNR
 $\rho_{\rm net} \geq 10$, which required $\sim$152000 draws in total.
 
@@ -251,6 +252,7 @@ single-image runs.
 
 \subsection{Sky localization, sky maps and localization metrics}
 \label{sec:antenna_pattern}
+\label{sec:skymaps}% merged section: both old labels point here
 
 The sky localization of a gravitational-wave source relies mainly on
 triangulation: the difference in arrival time between detectors constrains
@@ -269,9 +271,6 @@ different ring and a different antenna pattern
 \citep{Hannuksela_skyloc,hubble_constant_lensing}. Requiring the two images to share one sky position keeps only the region where the two constraints
 overlap. We test this mechanism directly in
 Sect.~\ref{sec:results_timedelay}.
-
-%\subsection{Sky maps and localization metrics}
-%\label{sec:skymaps}
 
 For every pair we build three sky maps, one per image and one for the joint
 analysis, from the posterior samples in right ascension $\alpha$ and
@@ -563,8 +562,9 @@ follow-up feasibility), and Low SNR (4 events with H1+L1 network
 SNR $\rho_{\rm HL} < 15$, among the faintest in the population, included to
 test how much Virgo can help when the signal itself is weak).
 
-Figure~\ref{fig:hl_vs_hlv_snr} shows the network SNR of every event with
-and without Virgo, with the five groups highlighted. We checked that this
+Figure~\ref{fig:hl_vs_hlv_snr} shows, for every event, the fractional gain
+in network SNR from adding Virgo, $\rho_{\rm HLV}/\rho_{\rm HL} - 1$,
+against the H1+L1 SNR, with the five groups highlighted. We checked that this
 selection does not leave out events likely to benefit strongly from Virgo.
 Every event in the population with a fractional SNR gain above
 $\sim 19\,\%$ belongs to Core, and all unselected events with
@@ -572,19 +572,18 @@ $A_{90}^{\rm joint,\,HL} > 200\,\mathrm{deg}^2$ have a Virgo SNR
 $\rho_{\rm V1} = (\rho_{\rm HLV}^2 - \rho_{\rm HL}^2)^{1/2} \lesssim 10$,
 below that of the Core events with similar HL areas.
 
-\begin{figure*}[htbp]
+\begin{figure}[htbp]
     \centering
-    % Drawn at its printed size (page width), so it is not scaled
     \includegraphics[width=\hsize]{Figures/hl_vs_hlv_snr.png}
-    \caption{Network SNR with H1+L1+V1 ($\rho_{\rm HLV}$) versus H1+L1
-    ($\rho_{\rm HL}$) for the 157 events. Grey points are events not
+    \caption{Fractional gain in network SNR from adding Virgo,
+    $\rho_{\rm HLV}/\rho_{\rm HL} - 1$, versus the H1+L1 network SNR
+    $\rho_{\rm HL}$, for the 157 events. Grey points are events not
     selected for the Virgo analysis; colored markers are the 40 events of
-    the stratified subsample, with one color and marker per selection group.
-    The right panel zooms
-    into the low-SNR end, $13 < \rho_{\rm HL} < 20$. The dashed line marks
-    $\rho_{\rm HLV} = \rho_{\rm HL}$.}
+    the stratified subsample, with one color and marker per selection group
+    as in Fig.~\ref{fig:hl_vs_hlv_scatter}. The dotted line marks
+    $\rho_{\rm HL} = 15$, the limit of the Low SNR group.}
     \label{fig:hl_vs_hlv_snr}
-\end{figure*}
+\end{figure}
 
 Because this selection deliberately overrepresents events favorable to
 Virgo, the median statistics reported below describe this stratified
