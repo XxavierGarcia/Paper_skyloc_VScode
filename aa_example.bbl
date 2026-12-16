@@ -1,4 +1,4 @@
-\begin{thebibliography}{38}
+\begin{thebibliography}{39}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 
 \bibitem[{Abbott {et~al.}(2016)Abbott, Abbott, Abbott, Abernathy, Acernese, Ackley, {et~al.}}]{GW150914}
@@ -30,6 +30,9 @@ Colleoni, M., Vidal, F. A.~R., Garc{\'\i}a-Quir{\'o}s, C., Ak{\c{c}}ay, S., \& B
 
 \bibitem[{Dai {et~al.}(2017)Dai, Venumadhav, \& Sigurdson}]{population_lensing}
 Dai, L., Venumadhav, T., \& Sigurdson, K. 2017, Phys. Rev. D, 95, 044011
+
+\bibitem[{Essick(2025)}]{essick2025ligodetectdaylightsavings}
+Essick, R. 2025, Can LIGO Detect Daylight Savings Time?
 
 \bibitem[{Ezquiaga {et~al.}(2021)Ezquiaga, Holz, Hu, Lagos, \& Wald}]{Lensing_phase_effects}
 Ezquiaga, J.~M., Holz, D.~E., Hu, W., Lagos, M., \& Wald, R.~M. 2021, Phys. Rev. D, 103, 064047

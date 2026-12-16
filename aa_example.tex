@@ -157,8 +157,10 @@ simulated population, the parameter estimation, and the sky maps.
 Section~\ref{sec:results_hl} presents the results for the H1+L1 network,
 and Sect.~\ref{sec:virgo} those obtained when Virgo is added. We summarize
 our conclusions in Sect.~\ref{sec:conclusions}.
-Appendix~\ref{app:calibration} checks the calibration of the sky maps, and
-Appendix~\ref{app:virgo_table} gives the per-event results of the Virgo subsample.
+Appendix~\ref{app:population} describes the injected population in more
+detail, Appendix~\ref{app:calibration} checks the calibration of the sky
+maps, and Appendix~\ref{app:virgo_table} gives the per-event results of the
+Virgo subsample.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{Methods}
@@ -192,13 +194,39 @@ $0.70$, independently. An image is kept only if both detectors are
 observing and $\rho_{\rm net} \geq 10$. Events with fewer than two
 surviving images are discarded, and when more than two survive we keep the
 two with the highest network SNR. This leaves the 157 lensed pairs
-analyzed in this work.
+analyzed in this work. We introduce this filter because it changes the
+image multiplicity of the sample: most detectable systems are quadruply
+imaged (378 of the 500), but once each image requires both detectors to be
+observing and $\rho_{\rm net} \geq 10$, most surviving events keep only two
+images (about $88\,\%$ of the 157). An
+independent duty cycle for each image is a simplification: real duty
+cycles follow daily and weekly patterns, with regular gaps for maintenance
+\citep{essick2025ligodetectdaylightsavings}.
+With realistic gaps in the observing time, images separated by short time
+delays are more likely to survive the cut together, which could also
+change the distributions of other parameters.
 
-%## Figure 4.6 gives an overview of the mass distribution of the selected injections.
+Figure~\ref{fig:population} gives an overview of the selected injections:
+their source-frame component masses, colored by the pair SNR
+$\rho_{\rm pair} = (\rho_1^2 + \rho_2^2)^{1/2}$, and, in the inset, their
+true and effective luminosity distances, $D_L$ and
+$D_L^{\rm eff} = D_L/\sqrt{|\mu|}$, where $\mu$ is the magnification of
+each image, compared with those of the 500 detectable events.
+Appendix~\ref{app:population} compares the two samples for other
+parameters.
 
-%#### say that we introduced this filter because it changed the multiplicity distribution. Additionally if one were to simulate realistic gap distributions it could introduce additional changes in the distributions of various parameters because images with shorter time delays between them are more likely to survive the cut together due to the non uniform distribution of realistic duty cycles. ref: https://arxiv.org/abs/2509.11849
-
-%### try to join figure of population with the one of luminosity distances. Aldo think to put more plots like histograms tot he appendix. Multiplicity plot maybe coment it with a parentesis (without the filter 80% are i quadsystems with it over 80ç5 are just doubles).
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\hsize]{Figures/population.png}
+    \caption{Source-frame component masses of the 157 analyzed lensed
+    pairs, colored by the pair SNR $\rho_{\rm pair}$. Dashed lines mark
+    constant total mass $M$ and dotted lines constant mass ratio $q$.
+    Inset: distribution of the true luminosity distance $D_L$ of each event
+    (brown) and of the effective luminosity distance $D_L^{\rm eff}$ of each
+    image (orange), for the 157 analyzed pairs (solid) and the 500
+    detectable events (dashed).}
+    \label{fig:population}
+\end{figure}
 
 
 \subsection{Parameter estimation}
@@ -218,10 +246,21 @@ the injected value. Mass ratios $q=m_2/m_1$ are uniform in $[0.05, 1]$, and prio
 
 The two images of each pair are then analyzed jointly with \textsc{Hanabi}
 \citep{PE_lensing_bayes}, under the hypothesis that they are lensed images
-of the same source. In geometric optics, 
-
-%# put equation TFM
-
+of the same source. In geometric optics, each image is a copy of the
+unlensed waveform of the source, rescaled in amplitude and shifted in time
+and phase
+\citep{theligoscientificcollaboration2026gwtc40searchesgravitationalwavelensing}:
+the frequency-domain strain of image $j$ is
+\begin{equation}
+    \tilde{h}_j(f) = |\mu_j|^{1/2}\,
+    e^{-2\pi i f t_j + i\pi n_j\,\mathrm{sign}(f)}\,
+    \tilde{h}_{\rm U}(f;\boldsymbol{\theta}) ,
+    \label{eq:lensed_strain}
+\end{equation}
+where $\tilde{h}_{\rm U}$ is the unlensed waveform, and $\mu_j$, $t_j$ and
+$n_j$ are the magnification, arrival time and Morse index of the image. The
+Morse index is $0$, $1/2$ or $1$ for an image at a minimum, a saddle point
+or a maximum of the arrival-time surface \citep{morse_index}.
 
 We denote by $\boldsymbol{\theta}$ the parameters
 shared by the two images: the masses, spins, sky position
@@ -252,7 +291,7 @@ single-image runs.
 
 \subsection{Sky localization, sky maps and localization metrics}
 \label{sec:antenna_pattern}
-\label{sec:skymaps}% merged section: both old labels point here
+\label{sec:skymaps}
 
 The sky localization of a gravitational-wave source relies mainly on
 triangulation: the difference in arrival time between detectors constrains
@@ -842,6 +881,57 @@ analyze the full population with three detectors.
 
 
 \begin{appendix}
+
+\section{Injected population}
+\label{app:population}
+
+Figure~\ref{fig:population_appendix} compares the 157 analyzed pairs with
+the 500 detectable events. For the 500 events all the images of each
+system are included, also those below the detection threshold, whereas
+the 157 pairs contain only the two analyzed images, both with
+$\rho_{\rm net} \geq 10$. This cut removes the faintest and the
+demagnified images, while the primary mass keeps the distribution of the
+detectable population.
+
+The bottom right panel compares the delays between the first image and
+each later image of the detectable events with the delay between the two
+analyzed images of each pair, $\Delta t_{\rm pair}$. The analyzed pairs have much shorter
+delays, with a median of $8.2$ hours, and 49 of them are separated by
+less than one hour, whereas the delays from the first image to each later
+image have a median of $9.9$ days. The two analyzed images are the brightest
+that pass the filter, and in systems with four images the two brightest
+images are often the two closest in time: this holds for 269 of the 378
+such systems among the detectable events, and for 66 of the 119 analyzed
+pairs that come from them. These two groups produce the two peaks of the
+distribution: the 83 pairs formed by the two images closest in time of a
+system with three or four images have a median delay of $0.8$ hours,
+against $4.1$ days for the other 57 such pairs and $43.9$ days for the 17
+pairs from systems with only two images. Since the gain of the joint
+analysis depends on
+the rotation of the Earth between the two images
+(Sect.~\ref{sec:results_timedelay}), this distribution of delays sets the
+median improvement of our sample.
+
+\begin{figure*}[htbp]
+    \centering
+    \includegraphics[width=0.49\hsize]{Figures/snr_L1_H1_net_overlay_ler.png}
+    \hfill
+    \includegraphics[width=0.49\hsize]{Figures/mass_1_source_hist_overlay_ler.png}
+    \\[2mm]
+    \includegraphics[width=0.49\hsize]{Figures/magnifications_hist_overlay_absolute.png}
+    \hfill
+    \includegraphics[width=0.49\hsize]{Figures/time_delays_appendix.png}
+    \caption{Injected population of the 157 analyzed pairs (solid lines)
+    and the 500 detectable events (dashed lines). Top left: optimal SNR of
+    each image in L1, H1 and the network. Top right: primary source-frame
+    mass $m_1^{\rm src}$. Bottom left: absolute magnification $|\mu|$ of each
+    image. Bottom right: time delays $\Delta t_{1j}$ between the first image
+    and images $j = 2, 3, 4$ of the detectable events, for images with
+    $\rho_{\rm net} > 10$, joined in a single histogram, and delay $\Delta t_{\rm pair}$ between the two
+    analyzed images of each pair; dotted lines mark characteristic
+    timescales.}
+    \label{fig:population_appendix}
+\end{figure*}
 
 \section{Calibration of the sky maps}
 \label{app:calibration}
