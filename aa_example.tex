@@ -174,7 +174,7 @@ Virgo subsample.
 We generate a population of strongly lensed binary black holes with
 \textsc{LeR} v0.4.2
 \citep{phurailatpam2026lerlvkligovirgokagracollaboration}, using its default
-source and lens models: galaxy-scale lenses described by an elliptical
+source and lens models (Table~\ref{tab:ler_params}): galaxy-scale lenses described by an elliptical
 power law with external shear \citep{Tessore2015}, in the geometric optics
 regime. Signal-to-noise ratios (SNRs) are computed with \textsc{gwsnr}
 \citep{gwsnrpythonpackageefficient} for the H1+L1 network
@@ -328,7 +328,7 @@ Eq.~\eqref{eq:joint_posterior}, or of a single image, marginalized over all
 other parameters, with $d = \{d_1, d_2\}$ for the joint maps, and $\mathrm{d}\Omega = \cos\delta\,\mathrm{d}\alpha\,
 \mathrm{d}\delta$. As a second metric we use the fraction of posterior
 probability contained in the single most probable constellation, computed
-with \texttt{ligo-skymap-constellations}. Due to the very unequal distribution of areas covered by each oficial constellation this has a looser correlation with actual localization accuracy, but can be interesting to study for possible applications in outreach and for considering naming conventions for lensed GWs.
+with \texttt{ligo-skymap-constellations}. Due to the very unequal distribution of areas covered by each official constellation this has a looser correlation with actual localization accuracy, but can be interesting to study for possible applications in outreach and for considering naming conventions for lensed GWs.
 
 
 
@@ -343,7 +343,8 @@ We now assess the improvement in sky localization achieved by the joint analysis
 For each of the 157 events, we compute the 90\,\% credible sky area $A_{90}$
 (Eq.~\eqref{eq:A90}) from the single-image posteriors of image~1 and
 image~2, and from the joint posterior. We define the best single-image area
-as $A_{90}^{\rm best} \equiv \min(A_{90}^{(1)}, A_{90}^{(2)})$, and the
+as $A_{90}^{\rm best} \equiv \min(A_{90}^{(1)}, A_{90}^{(2)})$, the worst
+as $A_{90}^{\rm worst} \equiv \max(A_{90}^{(1)}, A_{90}^{(2)})$, and the
 per-event improvement factor from combining the two images as
 \begin{equation}
     \mathrm{IF}_{\rm joint} \equiv A_{90}^{\rm best} / A_{90}^{\rm joint} .
@@ -351,15 +352,27 @@ per-event improvement factor from combining the two images as
 \end{equation}
 
 Figure~\ref{fig:cdf_pdf_area90} shows the cumulative distributions of
-$A_{90}$ for the best single-image and joint analyses. The
+$A_{90}$ for the worst and best single images and for the joint analysis. The
 joint distribution is shifted to smaller areas across the entire sample: the
-median 90\,\% credible area drops from $562.5\,\mathrm{deg}^2$ (best single image) to $90.7\,\mathrm{deg}^2$ (joint), a median improvement factor of
+median 90\,\% credible area drops from $562.5\,\mathrm{deg}^2$ (best single image; $913.1\,\mathrm{deg}^2$ for the worst) to $90.7\,\mathrm{deg}^2$ (joint), a median improvement factor of
 $\mathrm{IF}_{\rm joint} = 5.19$. The joint analysis reduces the sky area of every one of the 157 events, with $\mathrm{IF}_{\rm joint}$
 between $1.11$ and $27.90$. The improvement is therefore general, and does
 not come from just a few events with a favorable sky position. Six events ($3.8\,\%$) reach a joint area below
 $10\,\mathrm{deg}^2$, the benchmark commonly adopted for host-galaxy
 identification and multimessenger follow-up with wide-field survey
 telescopes \citep{Abbott2020Prospects}.
+
+For reference, Fig.~\ref{fig:cdf_pdf_area90} also shows the 14 events of
+GWTC-6.0 \citep{theligoscientificcollaboration2026gwtc60observationsendfourth} observed by H1 and L1 alone, from
+their published sky maps (\texttt{IMRPhenomXPNR}). Their median area,
+$1990\,\mathrm{deg}^2$, is larger than that of our worst single image,
+although their median network SNR, $10.5$, is only somewhat lower than that
+of our images ($13.7$). The comparison is only indicative: these events
+were observed with the O4c sensitivity, and our own sky maps are somewhat
+too small (Appendix~\ref{app:calibration}). The 47 GWTC-6.0 events observed
+by H1, L1, and Virgo have a median area of $540.3\,\mathrm{deg}^2$, and the
+remaining six were observed by other networks; we discuss the gain from a
+third detector in Sect.~\ref{sec:virgo}.
 
 The 90\,\% credible regions of our sky maps are somewhat too small,
 especially for sources close to the celestial poles
@@ -400,15 +413,13 @@ than that of the best single image.
     \centering
     \includegraphics[width=\hsize]{Figures/cdf_90_area.png}
     \caption{Cumulative distribution of the 90\,\% credible sky area of the
-    157 lensed pairs observed by H1+L1, for the best single image (blue,
-    dashed) and the joint analysis (orange, solid). The vertical dotted line
-    marks $10\,\mathrm{deg}^2$.}
+    157 lensed pairs observed by H1+L1, for the worst single image (blue,
+    dotted), the best single image (blue, dashed) and the joint
+    analysis (orange, solid). The grey dash-dotted line shows the
+    published sky maps of the 14 GWTC-6.0 events observed by H1+L1. The
+    vertical black dotted line marks $10\,\mathrm{deg}^2$.}
     \label{fig:cdf_pdf_area90}
 \end{figure}
-
-%# add curve GWTC6
-
-%## add curve for the worst image
 
 \subsection{Dependence on Earth rotation}
 \label{sec:results_timedelay}
@@ -417,19 +428,21 @@ The mechanism described in Sect.~\ref{sec:antenna_pattern} makes a direct
 prediction: the gain from the joint analysis should depend on how much the
 detector network has rotated between the two images, and not on the time
 delay itself. The orientation of the network with respect to the source
-repeats every sidereal day. We therefore measure the rotation by the
-number of sidereal hours, between 0 and 12, that separate the time delay
-from the nearest whole number of sidereal days; one hour corresponds to a
-rotation of $15^\circ$.
+repeats every sidereal day. We therefore measure the rotation by how far
+the time delay is from the closest multiple of one sidereal day, in
+sidereal hours: a delay of $2.3$ sidereal days, for example, is $0.3$ days,
+or $7.2$ hours, away from two sidereal days. This quantity lies between 0
+and 12 hours, and one hour corresponds to a rotation of $15^\circ$.
 
 Figure~\ref{fig:if_vs_rotation} shows $\mathrm{IF}_{\rm joint}$ against
 this quantity for the 157 pairs. The two are strongly correlated. The 60 pairs with less than one hour of rotation
 have a median $\mathrm{IF}_{\rm joint} = 2.1$, against $8.3$ for the
-remaining 97 pairs. All 36 pairs with $\mathrm{IF}_{\rm joint} > 10$ have
+remaining 97 pairs. All 37 pairs with $\mathrm{IF}_{\rm joint} > 10$ have
 more than one hour of rotation, and 24 of the 25 pairs with
-$\mathrm{IF}_{\rm joint} < 2$ have less. The binned medians stay at about
-$1.8$ below $0.3$ hours, increase rapidly between about $0.3$ and $3$
-hours, and then flatten between $8.4$ and $8.9$: once the network has
+$\mathrm{IF}_{\rm joint} < 2$ have less. Grouping the pairs in bins of
+rotation, the median $\mathrm{IF}_{\rm joint}$ stays at about $1.8$ below
+$0.3$ hours, increases rapidly between about $0.3$ and $3$ hours, and then
+flattens between $8.4$ and $8.9$: once the network has
 turned by a few tens of degrees, further rotation brings no additional
 improvement on average.
 
@@ -448,15 +461,13 @@ SNR \citep{triangulation_GW}.
     \centering
     \includegraphics[width=\hsize]{Figures/if_joint_vs_earth_rotation.png}
     \caption{Improvement factor of the joint analysis versus the Earth
-    rotation between the arrival of the two images, measured as the
-    difference between the time delay and the nearest integer multiple of half a sidereal day. Small markers: individual pairs, with those below
-    $0.01$ hours drawn at the left edge. Large markers: medians in bins of
-    rotation, with error bars from the 16th to the 84th percentile. The
-    dashed line marks one hour ($15^\circ$).}
+    rotation between the arrival of the two images, measured by how far the
+    time delay is from the closest multiple of one sidereal day
+    (Sect.~\ref{sec:results_timedelay}). It is at most 12 hours
+    ($180^\circ$), for a delay halfway between two multiples. Each marker
+    is a lensed pair. The dashed line marks one hour ($15^\circ$).}
     \label{fig:if_vs_rotation}
 \end{figure}
-
-%## delete bins and median points
 
 
 \subsection{Dependence on network SNR}
@@ -464,16 +475,16 @@ SNR \citep{triangulation_GW}.
 
 Figure~\ref{fig:area_vs_snr} shows $A_{90}$ as a function of the network
 SNR, for each image at its own SNR and for the joint analysis at the SNR
-of the pair, $\rho_{\rm pair} = (\rho_1^2 + \rho_2^2)^{1/2}$. The median
-single-image area decreases from $1205\,\mathrm{deg}^2$ at
+of the pair, $\rho_{\rm pair} = (\rho_1^2 + \rho_2^2)^{1/2}$. Grouping the
+analyses in bins of SNR, the median single-image area decreases from $1193\,\mathrm{deg}^2$ at
 $\rho_{\rm net} \approx 11$ to $182\,\mathrm{deg}^2$ at
-$\rho_{\rm net} \approx 36$, but at fixed SNR the areas between the 16th and
-84th percentiles still span a factor of 2.5 to 6, reflecting the role of the
+$\rho_{\rm net} \approx 36$, but within a bin the areas between the 16th and
+84th percentiles still span a factor of 2.5 to 6.4, reflecting the role of the
 sky position and the orientation of the network
 (Sect.~\ref{sec:antenna_pattern}). The joint analysis is not equivalent to
-a single observation at higher SNR. In the three SNR bins that contain both
-kinds of analysis, around $\rho_{\rm net} \approx 19$, 25, and 36, the
-median joint area is 4.4 to 4.9 times smaller than the median single-image
+a single observation at higher SNR. In the four SNR bins that contain both
+kinds of analysis, around $\rho_{\rm net} \approx 16$, 19, 25, and 36, the
+median joint area is 2.8 to 4.9 times smaller than the median single-image
 area at the same SNR. If the second image only added SNR, so that the area
 of the best single image scaled as $\rho^{-2}$ from its own SNR to that of
 the pair, the median improvement factor would be $1.9$ instead of $5.2$,
@@ -481,23 +492,23 @@ and 137 of the 157 joint areas lie below this expectation. The rest of the
 gain is geometric, and it is set by the rotation of the Earth between the
 two images (Sect.~\ref{sec:results_timedelay}).
 
+Figures~\ref{fig:if_vs_rotation} and \ref{fig:area_vs_snr} show the expected
+trends, but with a large scatter: many parameters, such as the sky
+position, the inclination and the SNR of each image, vary at the same time
+across the injections, and each figure shows the dependence on only one of
+them.
+
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=\hsize]{Figures/area_vs_snr_hl.png}
-    \caption{90\,\% credible sky area versus network SNR for the 157 pairs.
-    Small markers: single-image analyses at the SNR of each image (blue;
-    image~1 filled, image~2 open) and joint analyses at the SNR of the pair,
-    $(\rho_1^2 + \rho_2^2)^{1/2}$ (orange, with a dark edge). Large markers:
-    medians in bins
-    of SNR, with error bars from the 16th to the 84th percentile. Bins with
-    fewer than eight analyses are not shown.}
+    \caption{90\,\% credible sky area versus network SNR for the 157 pairs:
+    single-image analyses at the SNR of each image (blue; image~1 filled,
+    image~2 open) and joint analyses at the SNR of the pair,
+    $(\rho_1^2 + \rho_2^2)^{1/2}$ (orange, with a dark edge).}
     \label{fig:area_vs_snr}
 \end{figure}
 
-%## delte bind again nand median pints
 
-
-%## comment about that figs 3 and 4 show the intitutive expected trends but that the scatter is large bacause many parameters are varied once across the injection set and this are just low dimensional projections of dependencies.
 
 
 
@@ -514,17 +525,17 @@ raises the median to $69.3\,\%$, with $121/157$ pairs ($77.1\,\%$) above
 $50\,\%$ and $49/157$ pairs ($31.2\,\%$) above $90\,\%$.
 
 As a reference from real data, Fig.~\ref{fig:constellation_gwtc5} also
-includes the published sky maps of the 104 GWTC-5 candidates with a
+includes the published sky maps of the 67 GWTC-6.0 candidates with a
 false-alarm rate below $1\,\mathrm{yr}^{-1}$ for which source properties
-are reported \citep{GWTC5,GWTC5_observations}, separated by the detectors
-that observed them. The 11 events observed by H1 and L1 alone have a
-median of $36.2\,\%$ and none exceeds $53.2\,\%$, while the 75 events
-observed by H1, L1 and V1 have a median of $38.9\,\%$, with $6/75$
-($8.0\,\%$) above $90\,\%$. The best single image of our pairs thus reaches
+are reported \citep{theligoscientificcollaboration2026gwtc60observationsendfourth}, separated by the detectors
+that observed them. The 14 events observed by H1 and L1 alone have a
+median of $20.1\,\%$ and none exceeds $60.5\,\%$, while the 47 events
+observed by H1, L1 and V1 have a median of $38.0\,\%$, with $7/47$
+($14.9\,\%$) above $90\,\%$. The best single image of our pairs thus reaches
 a median similar to that of real three-detector events, although fewer
 pairs reach the highest fractions, and the joint analysis shifts the whole
 distribution to larger fractions using only two detectors and a repeated
-observation of the same source. Since the GWTC-5 events were observed with
+observation of the same source. Since the GWTC-6.0 events were observed with
 a lower sensitivity than the O5a configuration simulated here, this
 comparison is only indicative. The effect of adding Virgo under the same
 conditions is examined directly in Sect.~\ref{sec:virgo}.
@@ -536,14 +547,12 @@ conditions is examined directly in Sect.~\ref{sec:virgo}.
     dominant constellation. Solid lines show the 157 lensed pairs observed
     by H1+L1: the best single image of each pair, i.e. the image with the
     larger fraction (blue), and the joint analysis (orange). Dashed and
-    dotted black lines show the published GWTC-5 sky maps of the events
-    observed by H1+L1 (11) and by H1+L1+V1 (75). The 18 GWTC-5 events
+    dotted black lines show the published GWTC-6.0 sky maps of the events
+    observed by H1+L1 (14) and by H1+L1+V1 (47). The six GWTC-6.0 events
     observed by other networks are not shown. The size of each set is
     given in brackets in the legend.}
     \label{fig:constellation_gwtc5}
 \end{figure}
-
-%## add GWTC6 only, do a plot to compare
 
 
 
@@ -618,8 +627,7 @@ below that of the Core events with similar HL areas.
     $\rho_{\rm HLV}/\rho_{\rm HL} - 1$, versus the H1+L1 network SNR
     $\rho_{\rm HL}$, for the 157 events. Grey points are events not
     selected for the Virgo analysis; colored markers are the 40 events of
-    the stratified subsample, with one color and marker per selection group
-    as in Fig.~\ref{fig:hl_vs_hlv_scatter}. The dotted line marks
+    the stratified subsample, with one color and marker per selection group. The dotted line marks
     $\rho_{\rm HL} = 15$, the limit of the Low SNR group.}
     \label{fig:hl_vs_hlv_snr}
 \end{figure}
@@ -644,7 +652,9 @@ Appendix~\ref{app:virgo_table}.
     \caption{Joint 90\,\% credible area with H1+L1+V1 (HLV) versus H1+L1
     (HL), for the 40-event stratified subsample, with one color and marker
     per selection group. The dashed line marks equal area; every point falls below it.
-    The dotted line marks $10\,\mathrm{deg}^2$.}
+    The dash-dotted line marks a tenfold reduction of the area,
+    $\mathrm{IF}_{\rm Virgo} = A_{90}^{\rm joint,\,HL}/A_{90}^{\rm joint,\,HLV} = 10$,
+    and the dotted lines mark $10\,\mathrm{deg}^2$ with each network.}
     \label{fig:hl_vs_hlv_scatter}
 \end{figure}
 
@@ -662,10 +672,10 @@ this gain on the sky: with Virgo its joint area drops from $96.6$ to
 $9.4\,\mathrm{deg}^2$ (right panel). The median dominant-constellation fraction rises
 correspondingly, from $65.6\,\%$ (HL) to $99.3\,\%$ (HLV), and the number
 of events with more than $90\,\%$ of the probability in a single
-constellation grows from 13 to 24. The constellation fraction is a coarse
-measure, however: for 5 of the 40 events it decreases
-even though the area shrinks, since a smaller region can still straddle a
-constellation boundary.
+constellation grows from 13 to 24. The constellation fraction also depends on where the credible region falls
+relative to constellation boundaries: for 5 of the 40 events it decreases
+even though the area shrinks, since a smaller region can still be split
+across two or more constellations.
 
 Table~\ref{tab:virgo_groups} summarizes the areas and improvement factors
 by selection group, and Fig.~\ref{fig:hl_vs_hlv_slopechart} in
@@ -715,18 +725,6 @@ of events with a joint area below $10\,\mathrm{deg}^2$.}
 \subsection{Low-SNR events}
 \label{sec:virgo_lowsnr}
 
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=\hsize]{Figures/if_joint_hl_vs_hlv.png}
-    \caption{Improvement factor of the joint analysis over the best single
-    image with H1+L1+V1 versus H1+L1, for the 40 events of the Virgo
-    subsample, with one color and marker per selection group as in
-    Fig.~\ref{fig:hl_vs_hlv_scatter}. The dashed line marks equal
-    improvement factors, and the dotted line marks no gain from the joint
-    analysis, $\mathrm{IF}_{\rm joint}^{\rm HLV} = 1$.}
-    \label{fig:if_joint_hl_vs_hlv}
-\end{figure}
-
 The Low SNR group was included as a second null case: with
 $\rho_{\rm HL} < 15$, these events carry little signal in Virgo, and we
 expected the gain from adding V1 to be small. Its median improvement
@@ -764,6 +762,18 @@ HLV network, the same quantity, which we denote $\mathrm{IF}_{\rm joint}^{\rm HL
 to distinguish it from its HL counterpart $\mathrm{IF}_{\rm joint}^{\rm HL}$,
 drops to $2.18$.
 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\hsize]{Figures/if_joint_hl_vs_hlv.png}
+    \caption{Improvement factor of the joint analysis over the best single
+    image with H1+L1+V1 versus H1+L1, for the 40 events of the Virgo
+    subsample, with one color and marker per selection group as in
+    Fig.~\ref{fig:hl_vs_hlv_scatter}. The dashed line marks equal
+    improvement factors, and the dotted line marks no gain from the joint
+    analysis, $\mathrm{IF}_{\rm joint}^{\rm HLV} = 1$.}
+    \label{fig:if_joint_hl_vs_hlv}
+\end{figure}
+
 Figure~\ref{fig:if_joint_hl_vs_hlv} shows this effect event by event,
 comparing the improvement factor of the joint analysis within each network.
 For 30 of the 40 events, $\mathrm{IF}_{\rm joint}^{\rm HLV}$ is smaller than
@@ -786,8 +796,8 @@ remains, by a wide margin, the best result available for any of these
 events. What the drop in $\mathrm{IF}_{\rm joint}$
 indicates is that the specific role played by the second lensed image,
 namely supplying an independent triangulation baseline through its
-different arrival time and antenna-pattern orientation, is partially
-subsumed once a third detector already provides that information directly.
+different arrival time and antenna-pattern orientation, is partly taken
+over by a third detector, which provides that information directly.
 The lensed-pair technique and a richer detector network are therefore
 complementary rather than redundant: the contribution of the second
 image shrinks, without vanishing, as the triangulation power of the
@@ -818,8 +828,8 @@ a median improvement factor of $5.2$, and six pairs ($3.8\,\%$) reach areas
 below the $10\,\mathrm{deg}^2$ benchmark for follow-up with wide-field
 telescopes. The median fraction of the probability in the dominant
 constellation rises from $41.8\,\%$ to $69.3\,\%$, well above the medians
-of real GWTC-5 events observed by H1 and L1 alone ($36.2\,\%$) or by H1, L1
-and V1 ($38.9\,\%$).
+of real GWTC-6.0 events observed by H1 and L1 alone ($20.1\,\%$) or by H1,
+L1 and V1 ($38.0\,\%$).
 
 The gain is set by the rotation of the Earth between the two arrivals, not
 by the time delay itself. Pairs whose images are observed with network
@@ -884,6 +894,60 @@ analyze the full population with three detectors.
 
 \section{Injected population}
 \label{app:population}
+
+Table~\ref{tab:ler_params} lists the source and lens parameters with which
+\textsc{LeR} generates the population of Sect.~\ref{sec:population}.
+
+\begin{table*}[htbp]
+\centering
+\caption{Source and lens population parameters used by \textsc{LeR} v0.4.2
+\citep{phurailatpam2026lerlvkligovirgokagracollaboration} to generate the
+strongly lensed BBH population, all from its default configuration. They
+define the 500 detectable events; the duty-cycle filter of
+Sect.~\ref{sec:population} is applied afterwards.}
+\label{tab:ler_params}
+\small
+\begin{tabular}{lll}
+\hline\hline
+Parameter & Distribution or value & Reference \\
+\hline
+\multicolumn{3}{l}{\textit{Cosmology}} \\
+\quad $H_0$, $\Omega_m$, $\Omega_\Lambda$ &
+$70\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, 0.3, 0.7 (flat $\Lambda$CDM) &
+\citealt{phurailatpam2026lerlvkligovirgokagracollaboration} \\
+\multicolumn{3}{l}{\textit{Binary black hole source}} \\
+\quad Component masses $m_1$, $m_2$ & Power law + Gaussian (LIGO O3) &
+\citealt{Abbott2021pop} \\
+\quad Spin magnitudes $a_1$, $a_2$ & Uniform on $[0, 1]$ & \\
+\quad Spin tilts $\theta_1$, $\theta_2$ & Sine on $[0, \pi]$ & \\
+\quad Azimuthal spin angles $\phi_{12}$, $\phi_{JL}$ & Uniform on $[0, 2\pi]$ & \\
+\quad Inclination $\theta_{JN}$ & Sine on $[0, \pi]$ & \\
+\quad Polarization $\psi$ & Uniform on $[0, \pi]$ & \\
+\quad Coalescence phase $\phi_c$ & Uniform on $[0, 2\pi]$ & \\
+\quad Sky position $(\alpha, \delta)$ & Isotropic & \\
+\quad Source redshift $z_s$ & Merger rate density & \citealt{Oguri2018} \\
+\multicolumn{3}{l}{\textit{Lens galaxy}} \\
+\quad Optical depth $\tau(z_s)$ &
+$(D_c[\mathrm{Gpc}]/62.2)^3$ (singular isothermal sphere) &
+\citealt{Haris2018} \\
+\quad Velocity dispersion $\sigma_v$ &
+$161\,\mathrm{GenGamma}(0.869, 2.67)\,\mathrm{km\,s^{-1}}$ &
+\citealt{Choi_2007} \\
+\quad Lens redshift $z_L$ & Conditioned on $z_s$ (SDSS catalog) & \\
+\quad Density slope $\gamma$ & $\mathcal{N}(2.0, 0.2^2)$ &
+\citealt{Koopmans_2006,Auger_2010} \\
+\quad Axis ratio $q_L$ & Rayleigh$(s(\sigma_v))$, $q_L \in [0.2, 1]$ &
+\citealt{Wierda_2021} \\
+\quad External shear $\gamma_1$, $\gamma_2$ & $\mathcal{N}(0, 0.05^2)$ &
+\citealt{phurailatpam2026lerlvkligovirgokagracollaboration} \\
+\quad Lens model & Elliptical power law + external shear &
+\citealt{Tessore2015} \\
+\multicolumn{3}{l}{\textit{Detectability}} \\
+\quad Network SNR threshold & $\rho_{\rm net} \geq 10$ & \\
+\quad Detectable images & At least 2 & \\
+\hline
+\end{tabular}
+\end{table*}
 
 Figure~\ref{fig:population_appendix} compares the 157 analyzed pairs with
 the 500 detectable events. For the 500 events all the images of each
@@ -1038,7 +1102,7 @@ shows the joint areas of each event with both networks.
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.5\hsize]{Figures/hl_vs_hlv_area90_slopechart.png}
+    \includegraphics[width=0.53\hsize]{Figures/hl_vs_hlv_area90_slopechart.png}
     \caption{Joint 90\,\% credible area for each of the 40 events, with H1+L1
     (open markers) and H1+L1+V1 (filled markers), grouped by selection
     group. The dotted line marks $10\,\mathrm{deg}^2$.}
@@ -1111,9 +1175,5 @@ inj104 & Low SNR & 296.0 & 83.2 & 3.56 & 5.99 & 4.34 \\
 
 \end{appendix}
 
-
-
-
-%## add appendix with table 4.1 of TFM
 
 \end{document}

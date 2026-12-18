@@ -3,45 +3,52 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: aa_example.aux
 The style file: Bibtex/aa.bst
 Database file #1: references.bib
+Reallocated buffer (elt_size=1) to 40000 items from 20000.
+Reallocated sv_buffer (elt_size=1) to 40000 items from 20000.
+Reallocated ex_buf (elt_size=1) to 40000 items from 20000.
+Reallocated out_buf (elt_size=1) to 40000 items from 20000.
+Reallocated name_tok (elt_size=4) to 40000 items from 20000.
+Reallocated name_sep_char (elt_size=1) to 40000 items from 20000.
 Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
-You've used 39 entries,
+Reallocated str_pool (elt_size=1) to 130000 items from 65000.
+You've used 45 entries,
             3039 wiz_defined-function locations,
-            933 strings with 13331 characters,
-and the built_in function-call counts, 21689 in all, are:
-= -- 1788
-> -- 1813
-< -- 18
-+ -- 612
-- -- 567
-* -- 1860
-:= -- 3963
-add.period$ -- 39
-call.type$ -- 39
-change.case$ -- 334
-chr.to.int$ -- 37
-cite$ -- 39
-duplicate$ -- 710
-empty$ -- 1116
-format.name$ -- 671
-if$ -- 4344
+            973 strings with 42309 characters,
+and the built_in function-call counts, 101973 in all, are:
+= -- 6961
+> -- 16890
+< -- 19
++ -- 5641
+- -- 5586
+* -- 10346
+:= -- 19336
+add.period$ -- 45
+call.type$ -- 45
+change.case$ -- 2031
+chr.to.int$ -- 43
+cite$ -- 45
+duplicate$ -- 819
+empty$ -- 1257
+format.name$ -- 5705
+if$ -- 19715
 int.to.chr$ -- 3
 int.to.str$ -- 1
-missing$ -- 36
-newline$ -- 121
-num.names$ -- 156
-pop$ -- 312
+missing$ -- 41
+newline$ -- 139
+num.names$ -- 180
+pop$ -- 2005
 preamble$ -- 1
-purify$ -- 334
+purify$ -- 2031
 quote$ -- 0
-skip$ -- 743
+skip$ -- 826
 stack$ -- 0
-substring$ -- 1132
+substring$ -- 1225
 swap$ -- 5
 text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 351
+type$ -- 405
 warning$ -- 0
-while$ -- 153
+while$ -- 176
 width$ -- 0
-write$ -- 389
+write$ -- 449

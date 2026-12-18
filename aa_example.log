@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.11)  16 DEC 2026 17:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.11)  18 DEC 2026 17:39
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -806,7 +806,27 @@ LaTeX Font Info:    Font shape `T1/txss/m/it' in size <10> not available
 (Font)              Font shape `T1/txss/m/sl' tried instead on input line 171.
 LaTeX Font Info:    Font shape `T1/txss/m/sl' will be
 (Font)              scaled to size 9.49997pt on input line 171.
-<Figures/population.png, id=205, 477.9456pt x 340.6326pt>
+
+Underfull \hbox (badness 1270) in paragraph at lines 174--186
+\T1/txr/m/n/10 We gen-er-ate a pop-u-la-tion of strongly lensed bi-nary black
+ []
+
+
+Underfull \hbox (badness 2165) in paragraph at lines 174--186
+\T1/txr/m/n/10 de-fault source and lens mod-els (Ta-ble [][]A.1[][]): galaxy-scale
+ []
+
+
+Underfull \hbox (badness 3449) in paragraph at lines 174--186
+\T1/txr/m/n/10 lenses de-scribed by an el-lip-ti-cal power law with ex-ter-
+ []
+
+
+Underfull \hbox (badness 1303) in paragraph at lines 174--186
+\T1/txr/m/n/10 the pro-jected O5a sen-si-tiv-ity ([][][][][]
+ []
+
+<Figures/population.png, id=206, 477.9456pt x 340.6326pt>
 File: Figures/population.png Graphic file (type png)
 <use Figures/population.png>
 Package pdftex.def Info: Figures/population.png  used on input line 220.
@@ -818,141 +838,4 @@ Underfull \hbox (badness 1360) in paragraph at lines 235--244
 
 
 Underfull \hbox (badness 1137) in paragraph at lines 235--244
-\T1/txr/m/n/10 proved cal-i-bra-tion to nu-mer-i-cal rel-a-tiv-ity. We sam-ple with
- []
-
-[2 <./Figures/population.png>]
-Underfull \hbox (badness 1033) in paragraph at lines 338--339
-\T1/txr/m/n/10 by the joint anal-y-sis of strongly lensed im-age pairs, rel-a-
- []
-
-<Figures/inj007_globe_hl_hlv.png, id=270, 946.737pt x 425.6703pt>
-File: Figures/inj007_globe_hl_hlv.png Graphic file (type png)
-<use Figures/inj007_globe_hl_hlv.png>
-Package pdftex.def Info: Figures/inj007_globe_hl_hlv.png  used on input line 384.
-(pdftex.def)             Requested size: 523.5307pt x 235.39893pt.
-<Figures/cdf_90_area.png, id=271, 477.9456pt x 333.4056pt>
-File: Figures/cdf_90_area.png Graphic file (type png)
-<use Figures/cdf_90_area.png>
-Package pdftex.def Info: Figures/cdf_90_area.png  used on input line 401.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
-[3]
-<Figures/if_joint_vs_earth_rotation.png, id=288, 477.9456pt x 333.4056pt>
-File: Figures/if_joint_vs_earth_rotation.png Graphic file (type png)
-<use Figures/if_joint_vs_earth_rotation.png>
-Package pdftex.def Info: Figures/if_joint_vs_earth_rotation.png  used on input line 449.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
- [4 <./Figures/inj007_globe_hl_hlv.png> <./Figures/cdf_90_area.png> <./Figures/if_joint_vs_earth_rotation.png>]
-<Figures/area_vs_snr_hl.png, id=300, 477.9456pt x 333.4056pt>
-File: Figures/area_vs_snr_hl.png Graphic file (type png)
-<use Figures/area_vs_snr_hl.png>
-Package pdftex.def Info: Figures/area_vs_snr_hl.png  used on input line 486.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
-<Figures/constellation_cdf.png, id=309, 477.9456pt x 333.4056pt>
-File: Figures/constellation_cdf.png Graphic file (type png)
-<use Figures/constellation_cdf.png>
-Package pdftex.def Info: Figures/constellation_cdf.png  used on input line 534.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
-
-Underfull \hbox (badness 1931) in paragraph at lines 553--576
-\T1/txr/m/n/10 events ob-served by the full LIGO/Virgo/KAGRA net-work
- []
-
-
-Underfull \hbox (badness 1275) in paragraph at lines 553--576
-[][]\T1/txr/m/n/10 2016[][]) sky maps on a sim-u-lated pop-u-la-tion ob-served with
- []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [5 <./Figures/area_vs_snr_hl.png> <./Figures/constellation_cdf.png>]
-<Figures/hl_vs_hlv_snr.png, id=333, 477.9456pt x 333.4056pt>
-File: Figures/hl_vs_hlv_snr.png Graphic file (type png)
-<use Figures/hl_vs_hlv_snr.png>
-Package pdftex.def Info: Figures/hl_vs_hlv_snr.png  used on input line 616.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
-
-Underfull \hbox (badness 1817) in paragraph at lines 627--637
-\T1/txr/m/n/10 net-work, us-ing the Virgo O5 low-sensitivity de-sign curve
- []
-
-<Figures/hl_vs_hlv_area90_scatter.png, id=340, 477.9456pt x 333.4056pt>
-File: Figures/hl_vs_hlv_area90_scatter.png Graphic file (type png)
-<use Figures/hl_vs_hlv_area90_scatter.png>
-Package pdftex.def Info: Figures/hl_vs_hlv_area90_scatter.png  used on input line 643.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
-[6 <./Figures/hl_vs_hlv_snr.png> <./Figures/hl_vs_hlv_area90_scatter.png>]
-LaTeX Font Info:    Font shape `T1/txr/b/n' in size <9> not available
-(Font)              Font shape `T1/txr/bx/n' tried instead on input line 712.
-<Figures/if_joint_hl_vs_hlv.png, id=359, 477.9456pt x 333.4056pt>
-File: Figures/if_joint_hl_vs_hlv.png Graphic file (type png)
-<use Figures/if_joint_hl_vs_hlv.png>
-Package pdftex.def Info: Figures/if_joint_hl_vs_hlv.png  used on input line 720.
-(pdftex.def)             Requested size: 256.0748pt x 178.63222pt.
- [7 <./Figures/if_joint_hl_vs_hlv.png>] (./aa_example.bbl) [8]
-<Figures/snr_L1_H1_net_overlay_ler.png, id=391, 444.02689pt x 296.01791pt>
-File: Figures/snr_L1_H1_net_overlay_ler.png Graphic file (type png)
-<use Figures/snr_L1_H1_net_overlay_ler.png>
-Package pdftex.def Info: Figures/snr_L1_H1_net_overlay_ler.png  used on input line 917.
-(pdftex.def)             Requested size: 256.53291pt x 171.03104pt.
-<Figures/mass_1_source_hist_overlay_ler.png, id=392, 437.08896pt x 292.54897pt>
-File: Figures/mass_1_source_hist_overlay_ler.png Graphic file (type png)
-<use Figures/mass_1_source_hist_overlay_ler.png>
-Package pdftex.def Info: Figures/mass_1_source_hist_overlay_ler.png  used on input line 919.
-(pdftex.def)             Requested size: 256.53291pt x 171.7096pt.
-<Figures/magnifications_hist_overlay_absolute.png, id=393, 437.37804pt x 289.65816pt>
-File: Figures/magnifications_hist_overlay_absolute.png Graphic file (type png)
-<use Figures/magnifications_hist_overlay_absolute.png>
-Package pdftex.def Info: Figures/magnifications_hist_overlay_absolute.png  used on input line 921.
-(pdftex.def)             Requested size: 256.53291pt x 169.8891pt.
-<Figures/time_delays_appendix.png, id=394, 433.62pt x 289.08pt>
-File: Figures/time_delays_appendix.png Graphic file (type png)
-<use Figures/time_delays_appendix.png>
-Package pdftex.def Info: Figures/time_delays_appendix.png  used on input line 923.
-(pdftex.def)             Requested size: 256.53291pt x 171.0277pt.
-<Figures/calibration_pp_dec.png, id=400, 477.9456pt x 658.6206pt>
-File: Figures/calibration_pp_dec.png Graphic file (type png)
-<use Figures/calibration_pp_dec.png>
-Package pdftex.def Info: Figures/calibration_pp_dec.png  used on input line 966.
-(pdftex.def)             Requested size: 256.0748pt x 352.8761pt.
-<Figures/polar_h1l1_frame.png, id=406, 477.9456pt x 658.6206pt>
-File: Figures/polar_h1l1_frame.png Graphic file (type png)
-<use Figures/polar_h1l1_frame.png>
-Package pdftex.def Info: Figures/polar_h1l1_frame.png  used on input line 1002.
-(pdftex.def)             Requested size: 256.0748pt x 352.8761pt.
- [9
-
-] [10 <./Figures/snr_L1_H1_net_overlay_ler.png> <./Figures/mass_1_source_hist_overlay_ler.png> <./Figures/magnifications_hist_overlay_absolute.png> <./Figures/time_delays_appendix.png>] [11 <./Figures/calibration_pp_dec.png> <./Figures/polar_h1l1_frame.png>]
-<Figures/hl_vs_hlv_area90_slopechart.png, id=436, 477.9456pt x 665.8476pt>
-File: Figures/hl_vs_hlv_area90_slopechart.png Graphic file (type png)
-<use Figures/hl_vs_hlv_area90_slopechart.png>
-Package pdftex.def Info: Figures/hl_vs_hlv_area90_slopechart.png  used on input line 1041.
-(pdftex.def)             Requested size: 261.76535pt x 364.67299pt.
- [12
-
-
- <./Figures/hl_vs_hlv_area90_slopechart.png>] [13] (./aa_example.aux)
- ***********
-LaTeX2e <2025-11-01>
-L3 programming layer <2026-03-20>
- ***********
-Package rerunfilecheck Info: File `aa_example.out' has not changed.
-(rerunfilecheck)             Checksum: 0760074BFF65978798DE7E7AD4C2523A;3976.
- ) 
-Here is how much of TeX's memory you used:
- 16694 strings out of 467363
- 264834 string characters out of 5419000
- 728601 words of memory out of 6000000
- 45376 multiletter control sequences out of 15000+600000
- 744275 words of font info for 238 fonts, out of 8000000 for 9000
- 1141 hyphenation exceptions out of 8191
- 87i,14n,93p,970b,613s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/rtcxr.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/rtxbmi.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/rtxmi.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/rtxr.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/rtxr.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/rtxsc.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/txex.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/txsy.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/txsya.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on aa_example.pdf (13 pages, 2601016 bytes).
-PDF statistics:
- 543 PDF objects out of 1000 (max. 8388607)
- 454 compressed objects within 5 object streams
- 94 named destinations out of 1000 (max. 500000)
- 241 words of extra memory for PDF output out of 10000 (max. 10000000)
-
+\T1/txr/m/n/10 proved cal-i-bra-tion to nu-m
